@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Year Glow Up | Alchemy Valletta</title>
+<meta name="claude:search" content="A mobile-first landing page for a facial at a Valletta skin care studio. Visitors answer two quick questions and leave their number to book a free skin analysis. Soft ivory and navy spa styling with treatment photos.">
+<meta name="description" content="Free skin analysis and a facial planned only for your skin, at Alchemy Valletta. Book your New Year glow up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a calm, feminine Valletta skin and massage studio
+   IDEA the studio's own treatment card: ivory paper, navy ink, a fine gold line
+   PICTURE Alchemy's own shoot photos in a soft arched frame
+   COLOUR ivory #faf6f0 ground, navy #1b2533 ink and band, sand #efe4d6 fields, gold #a8834f line
+   TYPE Cormorant Garamond display + Jost text
+   LAYOUT phone: title, photo, quiz in one flow; laptop: title and quiz left, tall photo right */
+:root{color-scheme:light;--navy:#1b2533;--navy2:#26313f;--gold:#a8834f;--gold-soft:#d8c2a0;--ivory:#faf6f0;--sand:#efe4d6;--white:#fff;--ink:#2f2b28;--muted:#6f675f;--line:#e4d8c8}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 17px/1.65 'Jost',system-ui,sans-serif;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em;margin:0;color:var(--navy)}
+h2{font-size:clamp(2.1rem,6.4vw,2.9rem)}
+h3{font-size:1.5rem}
+p{margin:0}
+a{color:inherit}
+strong{font-weight:500}
+img{max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.col{width:100%;max-width:640px;margin-inline:auto;padding-inline:20px}
+.section{padding-block:64px}
+.section--alt{background:var(--sand)}
+.section--light{background:var(--white)}
+.lead{color:var(--muted);margin-top:14px}
+.top{display:flex;align-items:center;justify-content:space-between;max-width:1120px;margin-inline:auto;padding:18px 20px 6px}
+.logo{text-decoration:none;color:var(--navy);line-height:1}
+.logo b{display:block;font:500 1.7rem/1 'Cormorant Garamond',serif;letter-spacing:.3em}
+.logo small{display:block;margin-top:5px;font:400 .8rem/1 'Jost',sans-serif;letter-spacing:.2em;color:var(--gold)}
+.top a.tel{font-size:.9rem;text-decoration:none;color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:8px 16px;white-space:nowrap}
+.hero{padding-block:12px 52px}
+.proof{font-size:.9rem;color:var(--gold)}
+.hero h1{font-size:clamp(2.6rem,10vw,4rem);margin-top:10px}
+.hero__sub{margin-top:16px;color:var(--muted);max-width:34em}
+.hero__img{margin-top:26px;border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:4/4.4;background:var(--sand)}
+.hero__img img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.quiz{position:relative;margin:-64px 12px 0;background:var(--white);border-radius:18px;padding:22px 18px;box-shadow:0 10px 30px rgba(27,37,51,.10);scroll-margin-top:16px;border:1px solid var(--line)}
+.quiz__who{display:flex;align-items:center;gap:12px;font-size:.85rem;line-height:1.35;color:var(--muted)}
+.quiz__who strong{display:block;color:var(--navy);font:500 1.15rem/1.1 'Cormorant Garamond',serif}
+.mono{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sand);color:var(--gold);font:500 1.4rem 'Cormorant Garamond',serif}
+.quiz__count{margin-left:auto;font-size:.85rem;white-space:nowrap;color:var(--gold)}
+.quiz__bar{height:3px;border-radius:3px;background:var(--line);margin:14px 0 16px;overflow:hidden}
+.quiz__bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s ease}
+.q__title{font:500 1.6rem/1.15 'Cormorant Garamond',serif;color:var(--navy);outline:none}
+.q__hint{margin-top:6px;color:var(--muted);font-size:.95rem}
+.q__options{display:grid;gap:10px;margin-top:16px}
+.opt{width:100%;min-height:52px;padding:13px 20px;text-align:left;font:400 1.02rem/1.3 'Jost',sans-serif;color:var(--navy);background:var(--ivory);border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.opt:hover{background:var(--sand);border-color:var(--gold-soft)}
+.opt:active{background:var(--gold-soft)}
+.field{display:block;margin-top:12px;font-size:.9rem;color:var(--muted)}
+.field input{display:block;width:100%;margin-top:5px;padding:13px 16px;font:400 16px 'Jost',sans-serif;color:var(--ink);background:var(--ivory);border:1px solid #d6c8b5;border-radius:12px}
+.field input:focus{border-color:var(--gold);outline:none}
+.btn{display:block;width:100%;min-height:54px;margin-top:18px;padding:15px 22px;text-align:center;text-decoration:none;font:500 1.05rem/1.3 'Jost',sans-serif;color:var(--white);background:var(--navy);border:0;border-radius:999px;cursor:pointer;transition:background .15s ease}
+.btn:hover{background:var(--navy2)}
+.btn:disabled{opacity:.6;cursor:wait}
+.back{background:none;border:0;padding:6px 0;margin-top:10px;font:400 .9rem 'Jost',sans-serif;color:var(--muted);cursor:pointer;text-decoration:underline}
+.legal{margin-top:12px;font-size:13px;line-height:1.5;color:var(--muted)}
+.hero__ticks{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:.92rem;color:var(--muted)}
+.hero__ticks span::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:2px}
+.stack{margin-top:30px}
+.stack img{display:block;width:100%;aspect-ratio:4/3.3;object-fit:cover;object-position:50% 40%;border-radius:18px}
+.stack ul{list-style:none;margin:8px 0 0;padding:0}
+.stack li{padding:18px 0;border-bottom:1px solid var(--line)}
+.stack li strong{display:block;color:var(--navy);font:500 1.4rem/1.2 'Cormorant Garamond',serif}
+.stack .tag{display:inline-block;margin-bottom:6px;padding:2px 12px;border-radius:999px;background:var(--sand);color:var(--gold);font-size:13px}
+.stack li span.d{display:block;color:var(--muted);margin-top:4px}
+.stack li.feat{margin:12px 0;padding:22px 20px;border:1px solid var(--gold);border-radius:18px;background:var(--navy)}
+.stack li.feat strong{color:var(--white);font-size:1.7rem}
+.stack li.feat span.d{color:#d9d3cb}
+.stack li.feat .tag{background:var(--gold);color:var(--white)}
+.stack__foot{margin-top:18px;color:var(--navy);font:500 1.35rem/1.3 'Cormorant Garamond',serif}
+.trust{background:var(--navy);color:var(--ivory)}
+.trust h2{color:var(--ivory)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;margin-top:30px}
+.stat{border-top:1px solid rgba(216,194,160,.5);padding-top:12px}
+.stat b{display:block;font:400 1.9rem/1.1 'Jost',sans-serif;color:var(--gold-soft);white-space:nowrap}
+.stat span{display:block;margin-top:4px;font-size:.92rem;color:#c9c3bb}
+.badges{margin-top:34px;display:grid;gap:22px}
+.badge strong{display:block;color:var(--ivory);font:500 1.4rem/1.2 'Cormorant Garamond',serif}
+.badge span{display:block;margin-top:4px;color:#c9c3bb}
+.badge{border-left:1px solid var(--gold-soft);padding-left:18px}
+.badge i{display:none}
+.checks{list-style:none;margin:24px 0 0;padding:0}
+.checks li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.checks li:first-child{border-top:1px solid var(--line)}
+.checks strong{color:var(--navy)}
+.mirror{margin-top:26px;display:grid;gap:16px}
+.mirror p{font:italic 400 1.45rem/1.35 'Cormorant Garamond',serif;color:var(--navy)}
+.mirror + .lead{margin-top:26px}
+.steps{list-style:none;counter-reset:s;margin:30px 0 0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 28px 60px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--gold-soft);font:400 1.1rem 'Jost',sans-serif}
+.steps li::after{content:'';position:absolute;left:20px;top:46px;bottom:4px;width:1px;background:var(--gold-soft)}
+.steps li:last-child::after{display:none}
+.steps p{margin-top:4px;color:var(--muted)}
+.meet__img{width:100%;aspect-ratio:4/4.4;margin-bottom:26px;border-radius:999px 999px 18px 18px;object-fit:cover;object-position:50% 30%;display:block}
+.repeat{background:var(--white);border-radius:18px;padding:22px 18px;margin-top:30px;border:1px solid var(--line)}
+.faq{margin-top:22px}
+.faq details{border-bottom:1px solid var(--line);padding-block:16px}
+.faq summary{font:500 1.3rem/1.3 'Cormorant Garamond',serif;color:var(--navy);cursor:pointer}
+.faq details p{margin-top:8px;color:var(--muted)}
+.scarce{margin-top:28px;padding:18px 20px;border-radius:18px;background:var(--sand);color:var(--muted)}
+.scarce strong{color:var(--navy)}
+.ps{margin-top:28px;font:italic 400 1.3rem/1.45 'Cormorant Garamond',serif;color:var(--navy)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(250,246,240,.97);border-top:1px solid var(--line)}
+.sticky .btn{max-width:608px;margin:0 auto}
+.foot{background:var(--navy);color:#c9c3bb;font-size:.92rem;padding-block:34px 96px}
+.foot .logo{color:var(--ivory);display:inline-block;margin-bottom:16px}
+.foot p+p{margin-top:4px}
+.book{padding-block:24px 64px}
+.book .mono{width:64px;height:64px;margin-bottom:14px;font-size:1.9rem}
+.book h1{font-size:clamp(2.3rem,8vw,3.2rem);outline:none}
+.book__box{margin-top:24px;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px 20px}
+.book__box strong{font:500 1.5rem 'Cormorant Garamond',serif;color:var(--navy)}
+.book__box p{color:var(--muted);margin-top:6px}
+@media(min-width:960px){
+.col{max-width:1120px;padding-inline:40px}
+.section .col{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:0 72px;align-items:start}
+.section .col>*{grid-column:2}
+.section .col>.head{grid-column:1;grid-row:1/span 12;position:sticky;top:40px}
+.meet .col>.meet__img{grid-column:1;grid-row:1/span 12;margin:0}
+.meet .col>.head{grid-column:2;grid-row:auto;position:static}
+.hero .col{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:0 64px;align-items:start}
+.hero .col>*{grid-column:1}
+.hero .col>.hero__img{grid-column:2;grid-row:1/span 6;margin-top:10px;aspect-ratio:auto;align-self:stretch;min-height:560px}
+.top{padding-inline:40px}
+.hero .quiz{margin:28px 0 0;padding:28px}
+.repeat{padding:28px}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.section{padding-block:96px}
+.book .col{max-width:640px}}
+.cards{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;margin:28px -20px 0;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.card{position:relative;scroll-snap-align:start;aspect-ratio:4/5.2;border-radius:20px;overflow:hidden;background:var(--navy)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.04)}
+.card div{position:absolute;left:0;right:0;bottom:0;padding:70px 20px 20px;background:linear-gradient(to top,rgba(20,27,38,.92) 30%,rgba(20,27,38,0));color:#e9e3da;font-size:.98rem;line-height:1.5}
+.card strong{display:block;color:var(--white);font:500 1.6rem/1.15 'Cormorant Garamond',serif;margin-bottom:6px}
+.swipe{margin-top:10px;font-size:.9rem;color:var(--muted)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(1.1)}to{transform:scale(1)}}
+.hero h1,.hero__sub,.proof{animation:rise .9s ease both}
+.hero__sub{animation-delay:.12s}
+.hero__img img{animation:settle 2.4s ease-out both}
+@media(min-width:960px){.cards{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-columns:auto;margin-inline:0;padding:0;overflow:visible}.swipe{display:none}}
+@media(prefers-reduced-motion:reduce){.hero h1,.hero__sub,.proof,.hero__img img{animation:none}}
+.top .logo{height:56px;width:auto;display:block}
+.foot .logo{height:64px;width:auto;display:block;margin-bottom:16px}
+img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
+.trust .lead{color:#c9c3bb}
+.spot{margin:30px 0 0;position:relative;border-radius:20px;overflow:hidden}
+.spot img{display:block;width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 30%}
+.spot figcaption{position:absolute;left:0;right:0;bottom:0;padding:90px 20px 22px;background:linear-gradient(to top,rgba(20,27,38,.95) 35%,rgba(20,27,38,0));color:#e9e3da}
+.spot strong{display:block;color:var(--gold-soft);font:500 1.9rem/1.1 'Cormorant Garamond',serif;margin-bottom:6px}
+.cards--proof{margin-top:16px}
+.cards--proof .card{aspect-ratio:4/4.6}
+.cards--proof .card span{display:block}
+.reviews{display:grid;gap:16px;margin-top:26px}
+.review{margin:0;padding:22px 20px;background:var(--ivory);border-radius:18px;border:1px solid var(--line)}
+.stars{color:var(--gold);letter-spacing:.12em;font-size:1rem}
+.review p{margin-top:8px;font:italic 400 1.35rem/1.4 'Cormorant Garamond',serif;color:var(--navy)}
+.review cite{display:block;margin-top:10px;font-style:normal;color:var(--muted);font-size:.95rem}
+@media(min-width:960px){.cards--proof{grid-template-columns:repeat(3,minmax(0,1fr))}.cards--proof .card strong{font-size:1.35rem}}
+.opt{display:flex;align-items:center;gap:12px}
+.opt .em{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--white);font-size:1.15rem;line-height:1}
+.opt:hover .em{transform:scale(1.12)}
+.opt .em{transition:transform .15s ease}
+.spot figcaption{padding:70px 20px 20px;font:500 1.5rem/1.2 'Cormorant Garamond',serif;color:var(--gold-soft)}
+.meet__img{width:220px;height:220px;aspect-ratio:1;border-radius:50%;object-position:50% 18%;margin:0 0 22px;border:3px solid var(--white);box-shadow:0 0 0 1px var(--gold-soft)}
+@media(min-width:960px){.meet .col>.meet__img{width:300px;height:300px;justify-self:center}}
+.spot{max-width:320px}
+.spot img{aspect-ratio:4/5}
+@media(min-width:960px){.spot{max-width:360px}}
+.trust .col{text-align:center;display:flex!important;flex-direction:column;align-items:center}
+.trust .head{position:static!important;order:2;margin-top:34px;width:100%;max-width:560px}
+.trust h2{font-size:clamp(1.9rem,6vw,2.5rem);color:var(--ivory)}
+.trust .spot{order:1;margin:0;width:min(270px,78vw);max-width:none;overflow:visible;border-radius:999px 999px 14px 14px;position:relative}
+.trust .spot::before{content:'';position:absolute;inset:-12px;border:1px solid var(--gold-soft);border-radius:999px 999px 20px 20px;pointer-events:none}
+.trust .spot img{aspect-ratio:3/4;border-radius:999px 999px 14px 14px;object-position:50% 35%}
+.trust .head::before{content:'';display:block;width:40px;height:1px;background:var(--gold-soft);margin:0 auto 18px}
+.proof span{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--sand);border:1px solid var(--gold-soft);color:var(--navy);font-size:.9rem;font-weight:500}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+<img class="logo" src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta">
+<a class="tel" href="tel:+35699045740">+356 9904 5740</a>
+</header>
+
+<main id="landing">
+<section class="hero">
+<div class="col">
+<p class="proof"><span>Chosen for Miss Malta contestants&#x27; facials</span></p>
+<h1>Ready for a New Year Glow Up?</h1>
+<p class="hero__sub">Your skin deserves a facial treatment made specifically for its needs. Start with a free skin analysis today.</p>
+<div class="hero__img"><img src="/images/IMG_7930.jpg" alt="Facial treatment at Alchemy Valletta"></div>
+<form class="quiz" id="quiz" novalidate>
+<div class="quiz__who"><img class="mono" src="/images/W_jas_face.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
+<div class="quiz__bar"><i id="quizBar"></i></div>
+<div class="q" data-field="goal"><p class="q__title">What would you most like to change before the new year?</p><div class="q__options">
+<button type="button" class="opt" data-value="Dull, tired-looking skin"><span class="em" aria-hidden="true">✨</span>Dull, tired-looking skin</button>
+<button type="button" class="opt" data-value="Uneven tone or dark spots"><span class="em" aria-hidden="true">🌸</span>Uneven tone or dark spots</button>
+<button type="button" class="opt" data-value="Skin that feels less firm"><span class="em" aria-hidden="true">💆‍♀️</span>Skin that feels less firm</button>
+</div></div>
+<div class="q" data-field="when" hidden><p class="q__title">When would you like to come in?</p><div class="q__options">
+<button type="button" class="opt" data-value="This week"><span class="em" aria-hidden="true">⚡</span>This week</button>
+<button type="button" class="opt" data-value="Next week"><span class="em" aria-hidden="true">📅</span>Next week</button>
+<button type="button" class="opt" data-value="Before New Year&#x27;s Eve"><span class="em" aria-hidden="true">🥂</span>Before New Year&#x27;s Eve</button>
+</div></div>
+<div class="q" hidden>
+<p class="q__title">Where can we reach you?</p>
+<p class="q__hint">Next you can pick a time online, or we&#x27;ll call you to book your free skin analysis.</p>
+<label class="field">Your name 👋<input name="name" type="text" required autocomplete="name"></label>
+<label class="field">Mobile number 📱<input name="phone" type="tel" required autocomplete="tel" pattern="[+0-9 ()\-]{8,}" placeholder="+356"></label>
+<label class="field">Email 💌<input name="email" type="email" autocomplete="email" placeholder="Optional"></label>
+<button type="submit" class="btn" id="quizSubmit">Book my free skin analysis ✨</button>
+<p class="legal">By continuing you agree that Alchemy can contact you about your enquiry. <a href="https://alchemyspa.online/valletta/privacy-policy/">Privacy policy</a>.</p>
+</div>
+<button type="button" class="back" id="quizBack" hidden>Back</button>
+</form>
+<div class="hero__ticks"><span>Free skin analysis</span><span>No obligation to book</span><span>No needles, no downtime</span></div>
+</div>
+</section>
+
+<section class="section section--light">
+<div class="col">
+<div class="head"><h2>What's in Your Glow Up</h2>
+<p class="lead">Most facials are picked from a menu. Yours starts with your skin.</p></div>
+<div class="stack">
+<img src="/images/IMG_7933.jpg" alt="Alchemy therapist giving an advanced facial">
+<ul><li><span class="tag">Free</span><strong>Skin analysis at our Skin Strategy Station</strong><span class="d">We look at your skin&#x27;s condition and what it needs now, before anything touches it.</span></li>
+<li><span class="tag">Free</span><strong>Your personal skin plan</strong><span class="d">One clear recommendation: which treatment, and why. You decide if you go ahead.</span></li>
+<li class="feat"><span class="tag">Your glow up treatment</span><strong>The Alchemy Tailored Signature Facial</strong><span class="d">A facial made only for your skin, with the products and techniques it needs on the day. Around 90 minutes just for you.</span></li>
+<li><strong>Professional skincare</strong><span class="d">Babor and the professional brands we trust, the same care behind our Miss Malta facials.</span></li>
+<li><strong>Your own private room</strong><span class="d">It&#x27;s just you and your therapist, so you can fully relax and take all the time you need.</span></li></ul>
+<div class="stack__foot">Your skin analysis and personal plan are free</div>
+</div>
+</div>
+</section>
+
+<section class="section section--alt">
+<div class="col">
+<div class="head"><h2>Sound Familiar?</h2></div>
+<div class="mirror"><p>You booked the facial at the top of the menu because you didn&#x27;t know which one to pick.</p>
+<p>It felt lovely. A week later your skin looked the same.</p>
+<p>Someone tried to sell you five products on the way out.</p>
+<p>December is full of dinners and photos, and your skin looks as tired as you feel.</p></div>
+<p class="lead">It isn&#x27;t your skin. Most facials are chosen before anyone looks at your face. At Alchemy we do it the other way round. One face, one strategy.</p>
+</div>
+</section>
+
+<section class="section trust">
+<div class="col">
+<div class="head"><h2>Beauty and Wellness Sponsor of Miss Malta</h2></div>
+<figure class="spot"><img src="/images/W_missmalta.jpg" alt="Jasminka on stage with Miss Malta"></figure>
+</div>
+</section>
+
+<section class="section section--light">
+<div class="col">
+<div class="head"><h2>What Clients Say</h2>
+<p class="lead">Real reviews from Alchemy Valletta clients.</p></div>
+<div class="reviews"><blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Amazing facial experience, super competent and friendly beautician, who is the owner of the place. Innovative products and technologies. Highly recommend.</p><cite>Alena Taranka</cite></blockquote>
+<blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>The facial and massage were incredibly relaxing, and the staff was professional and welcoming. I left feeling refreshed and rejuvenated.</p><cite>Sarah Banavage</cite></blockquote>
+<blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Jasminka is amazing. She is warm, friendly, attentive and professional. She makes you feel welcome and relaxed.</p><cite>Dinka Lulic</cite></blockquote></div>
+</div>
+</section>
+
+<section class="section">
+<div class="col">
+<div class="head"><h2>3 Steps to Your Glow Up</h2></div>
+<ol class="steps"><li><h3>Answer 2 quick questions</h3><p>They tell us about your skin before you arrive.</p></li>
+<li><h3>Pick a time or get a call</h3><p>Book online in a minute, or we&#x27;ll call you to find a slot.</p></li>
+<li><h3>Get your skin analysis and plan</h3><p>It&#x27;s free, and there&#x27;s no obligation to book a treatment.</p></li></ol>
+<div class="scarce"><strong>We see one client at a time.</strong> That's why December fills up fast. If you want to glow for Christmas or New Year's Eve, book your analysis now.</div>
+<a class="btn" href="#quiz">Book my free skin analysis</a>
+</div>
+</section>
+
+<section class="section section--alt meet">
+<div class="col">
+<img class="meet__img" src="/images/W_jasminka.jpg" alt="Jasminka, founder of Alchemy Valletta">
+<h2>Meet Jasminka</h2>
+<p class="lead">Jasminka founded Alchemy to give every face its own strategy. She and her team will look at your skin, explain what it needs and plan your glow up.</p>
+<div class="repeat" data-repeat></div>
+</div>
+</section>
+
+<section class="section">
+<div class="col">
+<div class="head"><h2>Questions People Ask</h2></div>
+<div class="faq"><details><summary>Is the skin analysis really free?</summary><p>Yes. The skin analysis and your personal plan are free. You only pay if you choose to book a treatment.</p></details>
+<details><summary>Will you try to sell me products?</summary><p>No. You get one honest recommendation. What you do with it is up to you.</p></details>
+<details><summary>I don&#x27;t know which facial I need.</summary><p>That&#x27;s exactly what the analysis is for. We look at your skin first and recommend what fits.</p></details>
+<details><summary>Is Alchemy a clinic? Are there needles?</summary><p>Alchemy is an advanced skin care centre and spa. The glow up facial is non-invasive: no needles and no downtime.</p></details>
+<details><summary>Where are you and when are you open?</summary><p>Old Mint Street 39, Valletta. Monday to Wednesday and Friday 10:00 to 19:30, weekends 10:00 to 17:30. Closed Thursdays.</p></details></div>
+<p class="ps">P.S. The best facial you&#x27;ll have this year starts with a look at your skin, not a menu. The analysis is free and there&#x27;s no obligation. Book it before December fills up.</p>
+<a class="btn" href="#quiz">Book my free skin analysis</a>
+</div>
+</section>
+</main>
+
+<div class="sticky" id="sticky" hidden><a class="btn" style="margin-top:0" href="#quiz">Book my free skin analysis</a></div>
+
+<main id="book" class="book" hidden>
+<div class="col">
+<img class="mono" src="/images/W_jas_face.jpg" alt="Jasminka">
+<h1 id="bookTitle" tabindex="-1">Last Step: Pick Your Time</h1>
+<p class="lead">Thank you. Pick a time for your free skin analysis below, or wait for our call.</p>
+<div class="book__box">
+<strong>Book online now</strong>
+<p>Choose a free slot in our live calendar. It takes under a minute.</p>
+<a class="btn" id="freshaBtn" href="https://www.fresha.com/book-now/alchemy-spa-c7eyrnz0/all-offer?share=true&pId=1409831" target="_blank" rel="noopener">See available times</a>
+<p style="margin-top:14px">Prefer us to call? You don't need to do anything else. We'll call you on the number you gave us during opening hours.</p>
+</div>
+</div>
+</main>
+
+<footer class="foot">
+<div class="col">
+<img class="logo" src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta">
+<p>Alchemy Valletta, Old Mint Street 39, Valletta, Malta</p>
+<p><a href="tel:+35699045740">+356 9904 5740</a></p>
+<p><a href="mailto:valletta@alchemyspa.online">valletta@alchemyspa.online</a></p>
+<p><a href="https://alchemyspa.online/valletta/privacy-policy/">Privacy policy</a></p>
+<p>Monday to Wednesday and Friday, 10:00 to 19:30</p>
+<p>Saturday and Sunday, 10:00 to 17:30. Closed on Thursdays.</p>
+</div>
+</footer>
+
+<script>
+{
+  // Fill when Growth Apex is ready: inbound webhook for leads.
+  var WEBHOOK_URL = '';
+  var SOURCE = "alchemy-facials-glow-reset";
+  var BOOKING_URL = "https://www.fresha.com/book-now/alchemy-spa-c7eyrnz0/all-offer?share=true&pId=1409831";
+
+  var form = document.getElementById('quiz');
+  var questions = [].slice.call(form.querySelectorAll('.q'));
+  var back = document.getElementById('quizBack');
+  var submitBtn = document.getElementById('quizSubmit');
+  var answers = {};
+  var current = 0;
+
+  document.querySelectorAll('[data-repeat]').forEach(function (slot) {
+    slot.appendChild(questions[0].cloneNode(true));
+  });
+  document.querySelectorAll('#landing .q__title').forEach(function (t) { t.tabIndex = -1; });
+
+  var sticky = document.getElementById('sticky');
+  var inView = new Set();
+  var watcher = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) inView.add(entry.target); else inView.delete(entry.target);
+    });
+    sticky.hidden = inView.size > 0;
+  });
+  document.querySelectorAll('#quiz, [data-repeat]').forEach(function (el) { watcher.observe(el); });
+
+  function show(i) {
+    current = i;
+    questions.forEach(function (q, n) { q.hidden = n !== i; });
+    back.hidden = i === 0;
+    document.getElementById('quizCount').textContent = i < questions.length - 1 ? 'Question ' + (i + 1) + ' of ' + (questions.length - 1) : 'Your details';
+    document.getElementById('quizBar').style.width = (i + 1) / questions.length * 100 + '%';
+  }
+
+  document.addEventListener('click', function (e) {
+    var opt = e.target.closest('.opt');
+    if (!opt) return;
+    var q = opt.closest('.q');
+    var index = Math.max(questions.indexOf(q), 0);
+    answers[q.dataset.field] = opt.dataset.value;
+    show(index + 1);
+    questions[index + 1].querySelector('.q__title').focus({ preventScroll: true });
+    if (!form.contains(opt)) form.scrollIntoView({ block: 'start' });
+  });
+
+  back.addEventListener('click', function () { show(current - 1); });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var inputs = [].slice.call(questions[current].querySelectorAll('input'));
+    if (!inputs.every(function (input) { return input.reportValidity(); })) return;
+    submitBtn.disabled = true;
+    sendLead().then(showBooking);
+  });
+
+  function sendLead() {
+    var params = new URLSearchParams(location.search);
+    var data = Object.assign({ source: SOURCE, page: location.href }, answers);
+    new FormData(form).forEach(function (value, key) { data[key] = String(value).trim(); });
+    var parts = data.name.split(/\s+/);
+    data.firstName = parts[0];
+    data.lastName = parts.slice(1).join(' ');
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(function (key) {
+      if (params.get(key)) data[key] = params.get(key);
+    });
+    if (!WEBHOOK_URL) { console.info('Lead (no webhook set yet):', data); return Promise.resolve(); }
+    return fetch(WEBHOOK_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), keepalive: true })
+      .catch(function (err) { console.error('Lead post failed', err); });
+  }
+
+  function showBooking() {
+    watcher.disconnect();
+    sticky.hidden = true;
+    document.getElementById('landing').hidden = true;
+    document.getElementById('book').hidden = false;
+    window.scrollTo(0, 0);
+    document.getElementById('bookTitle').focus({ preventScroll: true });
+  }
+
+  show(0);
+}
+</script>
+</body>
+</html>
