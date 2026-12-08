@@ -58,8 +58,8 @@ button{font:inherit}
 /* ---------- HERO ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ivory)}
 .hero__photo{position:relative;height:min(50svh,460px);z-index:-1}
-.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
-.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(20,10,14,.55) 0%,rgba(20,10,14,0) 22%),linear-gradient(180deg,transparent 55%,rgba(253,248,246,.7) 80%,var(--ivory) 100%)}
+.hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 97%);mask-image:linear-gradient(180deg,#000 62%,transparent 97%)}
+.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(20,10,14,.55) 0%,rgba(20,10,14,0) 22%),linear-gradient(180deg,transparent 55%,rgba(253,248,246,.75) 76%,var(--ivory) 95%)}
 .brand{position:absolute;top:0;right:0;z-index:3;padding:14px 16px 0}
 .brand img{height:38px;width:auto;mix-blend-mode:screen}
 .hero__body{margin-top:-46px;padding-bottom:10px}
