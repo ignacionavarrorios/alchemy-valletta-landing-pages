@@ -218,6 +218,112 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 .trust .head::before{content:'';display:block;width:40px;height:1px;background:var(--gold-soft);margin:0 auto 18px}
 .proof span{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--sand);border:1px solid var(--gold-soft);color:var(--navy);font-size:.9rem;font-weight:500}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* ===== v3 DARK LUXE THEME (ref: warm candlelit spa ad) ===== */
+:root{--bg:#17110d;--bg2:#211813;--bg3:#2a1f18;--cream:#f5ede2;--cream2:#e8dccb;--txt2:#cdbfae;--gold1:#e2c08a;--gold2:#b8894b;--goldg:linear-gradient(135deg,#ecd3a4 0%,#c99a5b 45%,#a8763c 100%);--hair:rgba(226,192,138,.22)}
+body{background:var(--bg);color:var(--cream2)}
+h1,h2,h3{color:var(--cream)}
+h1 em,h2 em{font-style:italic;font-weight:500}
+.lead{color:var(--txt2)}
+.top{position:absolute;left:0;right:0;top:0;z-index:5;max-width:none}
+.top a.tel{color:var(--cream);border-color:var(--hair);background:rgba(23,17,13,.35);backdrop-filter:blur(6px)}
+.hero{position:relative;padding:0;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero__bg{position:absolute;inset:0;z-index:-1}
+.hero__bg img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;display:block;filter:sepia(.32) saturate(1.15) brightness(.88) contrast(1.05);animation:settle 2.6s ease-out both}
+.hero__bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,13,.55) 0%,rgba(23,17,13,.15) 22%,rgba(23,17,13,.55) 46%,rgba(23,17,13,.94) 70%,var(--bg) 100%)}
+.hero .col{padding-top:120px;padding-bottom:40px}
+.hero .proof span{background:rgba(23,17,13,.45);border:1px solid var(--hair);color:var(--gold1);backdrop-filter:blur(6px);font-weight:400;letter-spacing:.02em}
+.hero h1{font-size:clamp(2.9rem,12.5vw,5.2rem);line-height:.98;color:var(--cream);margin-top:14px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.brush{display:block;width:190px;height:14px;margin:16px 0 4px}
+.hero__sub{color:var(--cream2);font-size:1.12rem;line-height:1.5;margin-top:12px}
+.hero__checks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.hero__checks li{display:flex;align-items:center;gap:12px;color:var(--cream);font-size:1.02rem}
+.hero__checks li::before{content:'';flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--gold1);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23e2c08a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.hero__checks b{font-weight:500;color:var(--gold1);letter-spacing:.06em}
+.pcard{display:grid;grid-template-columns:1fr 1fr;margin-top:24px;background:linear-gradient(180deg,#f8f1e6,#efe3d1);border-radius:20px;color:#2a1f18;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pcard>div{padding:16px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pcard>div+div{border-left:1px solid rgba(42,31,24,.18)}
+.pcard__stars{display:flex;align-items:center;gap:6px;font:500 1.15rem 'Jost',sans-serif}
+.pcard__stars i{font-style:normal;color:#2a1f18;letter-spacing:1px;font-size:1.05rem}
+.pcard__laurel{display:flex;align-items:center;gap:4px}
+.pcard__laurel svg{width:16px;height:34px;flex:none}
+.pcard small{display:block;margin-top:2px;font:400 .82rem/1.3 'Cormorant Garamond',serif;font-size:.98rem;color:#3b2d23}
+.pcard strong{font:600 1rem/1.15 'Jost',sans-serif;color:#2a1f18}
+.pcard em{font:italic 500 1.05rem/1.2 'Cormorant Garamond',serif;color:#3b2d23}
+.pcard__ico{font-size:1.5rem;line-height:1;margin-bottom:4px}
+.btn{background:var(--goldg);color:#21170f;font-weight:500;letter-spacing:.01em;box-shadow:0 10px 28px rgba(201,154,91,.28),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{background:var(--goldg);transform:translateY(-1px);box-shadow:0 14px 34px rgba(201,154,91,.38),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn--hero{margin-top:22px;font-size:1.12rem;min-height:60px}
+.btn .arr{display:inline-block;margin-left:10px;transition:transform .2s ease}
+.btn:hover .arr{transform:translateX(4px)}
+.quizwrap{padding:8px 0 56px;background:var(--bg)}
+.quiz,.repeat{background:var(--cream);border-color:transparent;color:#2a1f18;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.quiz{margin:0}
+.quiz__who,.q__hint,.legal,.field{color:#6b5a4c}
+.quiz__who strong,.q__title{color:#21170f}
+.quiz__count{color:var(--gold2)}
+.quiz__bar{background:#e3d5c2}.quiz__bar i{background:var(--goldg)}
+.opt{background:#fff;border-color:#e6d9c7;color:#21170f}
+.opt:hover{background:#f6ead8;border-color:var(--gold1)}
+.opt .em{background:#f5ede2}
+.field input{background:#fff;border-color:#dccbb5;color:#21170f}
+.back{color:#6b5a4c}
+.hero__ticks{justify-content:center;color:var(--txt2)}
+.hero__ticks span::before{background:var(--gold1)}
+.hero__quote{border-left-color:var(--gold2);color:var(--cream)}
+.hero__quote cite{color:var(--txt2)}
+.section{background:var(--bg)}
+.section--light{background:var(--bg2)}
+.section--alt{background:var(--bg3)}
+.stack img{border-radius:22px;filter:sepia(.2) saturate(1.1)}
+.stack li{border-bottom-color:var(--hair)}
+.stack li strong{color:var(--cream)}
+.stack li span.d{color:var(--txt2)}
+.stack .tag{background:rgba(226,192,138,.14);color:var(--gold1)}
+.stack li.feat{background:linear-gradient(160deg,#3a2a1e,#241912);border:1px solid var(--gold2);box-shadow:0 0 0 4px rgba(226,192,138,.06),0 18px 40px rgba(0,0,0,.35)}
+.stack li.feat .tag{background:var(--goldg);color:#21170f}
+.stack li.feat strong{color:var(--gold1)}
+.stack__foot{color:var(--gold1)}
+.mirror p{color:var(--cream);padding-left:18px;border-left:1px solid var(--gold2)}
+.steps li::before{background:var(--goldg);color:#21170f;font-weight:500}
+.steps li::after{background:var(--hair)}
+.steps p{color:var(--txt2)}
+.scarce{background:rgba(226,192,138,.08);border:1px solid var(--hair);color:var(--txt2)}
+.scarce strong{color:var(--gold1)}
+.faq details{border-bottom-color:var(--hair)}
+.faq summary{color:var(--cream)}
+.faq details p{color:var(--txt2)}
+.ps{color:var(--cream)}
+.meet__img{border-color:var(--bg3);box-shadow:0 0 0 1px var(--gold2),0 20px 40px rgba(0,0,0,.4)}
+.trust{background:var(--bg2)}
+.trust .spot::before{border-color:var(--gold2)}
+.score{background:linear-gradient(160deg,#3a2a1e,#1d150f);border:1px solid var(--hair)}
+.review{background:var(--cream);border-color:transparent;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+.review header strong{color:#21170f}
+.review header small{color:#6b5a4c}
+.review p{color:#2a1f18}
+.review .av{background:#ecdcc4;color:#8a6435}
+.reviews__foot{color:var(--txt2)}
+.sticky{background:rgba(23,17,13,.94);border-top-color:var(--hair);backdrop-filter:blur(8px)}
+.foot{background:#100b08;color:var(--txt2)}
+.book{background:var(--bg)}
+.book__box{background:var(--cream);border-color:transparent}
+.book__box strong{color:#21170f}.book__box p{color:#6b5a4c}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.hero h1,.hero__sub,.proof,.brush,.hero__checks,.pcard,.btn--hero{animation:rise .9s ease both}
+.brush{animation-delay:.1s}.hero__sub{animation-delay:.15s}.hero__checks{animation-delay:.25s}.pcard{animation-delay:.35s}.btn--hero{animation-delay:.45s}
+@media(min-width:960px){
+.hero{min-height:760px;align-items:center}
+.hero__bg{left:38%}
+.hero__bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(23,17,13,.85) 18%,rgba(23,17,13,.2) 55%,rgba(23,17,13,.05) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 25%)}
+.hero .col{display:block;max-width:1120px;padding-top:130px;padding-bottom:70px}
+.hero .col>*{max-width:540px}
+.quizwrap .col{max-width:640px}
+.pcard{max-width:520px}
+.btn--hero{max-width:520px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero__bg img,.hero h1,.hero__sub,.proof,.brush,.hero__checks,.pcard,.btn--hero{animation:none}}
 </style>
 </head>
 <body>
@@ -228,12 +334,22 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 
 <main id="landing">
 <section class="hero">
+<div class="hero__bg"><img src="/images/IMG_7936.jpg" alt="Relaxing treatment at Alchemy Valletta"></div>
 <div class="col">
 <p class="proof"><span>For Busy Professionals</span></p>
-<h1>Melt Away a Year of Stress in One Hour</h1>
+<h1><em>Melt Away</em><br>a Year of Stress in One Hour</h1>
+<svg class="brush" viewBox="0 0 190 14" aria-hidden="true"><defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#c99a5b" stop-opacity=".2"/><stop offset=".35" stop-color="#e2c08a"/><stop offset="1" stop-color="#a8763c" stop-opacity=".15"/></linearGradient></defs><path d="M2 9 C40 3 90 2 188 5 C120 7 60 9 10 12 Z" fill="url(#bg)"/></svg>
 <p class="hero__sub">Stiff neck, tight shoulders, a head full of year-end lists? The Alchemy Signature Massage gives you a full hour of relaxation to start the year with restored energy.</p>
-<a class="rating" href="#reviews"><span class="g">G</span><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><b>5.0</b> from 44 Google reviews</span></a>
-<div class="hero__img"><img src="/images/IMG_7936.jpg" alt="Relaxing treatment at Alchemy Valletta"></div>
+<ul class="hero__checks"><li>The Alchemy Signature Massage</li><li>A private studio, just for you</li><li>Tailored to where you hold tension</li></ul>
+<div class="pcard">
+<div><div class="pcard__laurel"><svg viewBox="0 0 16 34" aria-hidden="true"><g fill="#b8894b"><path d="M13 33C5 28 2 20 3 10" stroke="#b8894b" stroke-width="1.2" fill="none"/><ellipse cx="3" cy="8" rx="2" ry="4" transform="rotate(-15 3 8)"/><ellipse cx="6" cy="14" rx="2" ry="4" transform="rotate(-40 6 14)"/><ellipse cx="2.5" cy="16" rx="1.8" ry="3.6" transform="rotate(20 2.5 16)"/><ellipse cx="7" cy="21" rx="2" ry="4" transform="rotate(-50 7 21)"/><ellipse cx="3.5" cy="23" rx="1.8" ry="3.6" transform="rotate(25 3.5 23)"/><ellipse cx="9" cy="27" rx="2" ry="3.8" transform="rotate(-60 9 27)"/></g></svg><div><div class="pcard__stars"><i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> 5.0</div><small>44 five-star Google reviews</small></div><svg style="transform:scaleX(-1)" viewBox="0 0 16 34" aria-hidden="true"><g fill="#b8894b"><path d="M13 33C5 28 2 20 3 10" stroke="#b8894b" stroke-width="1.2" fill="none"/><ellipse cx="3" cy="8" rx="2" ry="4" transform="rotate(-15 3 8)"/><ellipse cx="6" cy="14" rx="2" ry="4" transform="rotate(-40 6 14)"/><ellipse cx="2.5" cy="16" rx="1.8" ry="3.6" transform="rotate(20 2.5 16)"/><ellipse cx="7" cy="21" rx="2" ry="4" transform="rotate(-50 7 21)"/><ellipse cx="3.5" cy="23" rx="1.8" ry="3.6" transform="rotate(25 3.5 23)"/><ellipse cx="9" cy="27" rx="2" ry="3.8" transform="rotate(-60 9 27)"/></g></svg></div></div>
+<div><div class="pcard__ico" aria-hidden="true">🕯️</div><strong>One Full Hour</strong><em>of deep relaxation</em></div>
+</div>
+<a class="btn btn--hero" href="#quiz">Find my massage time<span class="arr" aria-hidden="true">&rarr;</span></a>
+</div>
+</section>
+<section class="quizwrap">
+<div class="col">
 <form class="quiz" id="quiz" novalidate>
 <div class="quiz__who"><img class="mono" src="/images/W_jas_face.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
 <div class="quiz__bar"><i id="quizBar"></i></div>
@@ -390,6 +506,10 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
   });
   document.querySelectorAll('#landing .q__title').forEach(function (t) { t.tabIndex = -1; });
 
+  if ('IntersectionObserver' in window) {
+    var rv = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); rv.unobserve(x.target); } }); }, { threshold: .12 });
+    document.querySelectorAll('.section .col > *, .review').forEach(function (el) { el.classList.add('reveal'); rv.observe(el); });
+  }
   var sticky = document.getElementById('sticky');
   var inView = new Set();
   var watcher = new IntersectionObserver(function (entries) {
@@ -398,7 +518,7 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
     });
     sticky.hidden = inView.size > 0;
   });
-  document.querySelectorAll('#quiz, [data-repeat]').forEach(function (el) { watcher.observe(el); });
+  document.querySelectorAll('.hero, #quiz, [data-repeat]').forEach(function (el) { watcher.observe(el); });
 
   function show(i) {
     current = i;
