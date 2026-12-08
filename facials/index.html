@@ -324,28 +324,88 @@ h1 em,h2 em{font-style:italic;font-weight:500}
 .btn--hero{max-width:520px}
 }
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero__bg img,.hero h1,.hero__sub,.proof,.brush,.hero__checks,.pcard,.btn--hero{animation:none}}
+
+/* v4: picture-first mobile hero, refined proof card */
+.top{justify-content:center}
+.top .logo{height:60px}
+.hero{display:block;min-height:0}
+.hero__bg{position:relative;inset:auto;height:min(112vw,520px);z-index:0}
+.hero__bg::after{background:linear-gradient(180deg,rgba(23,17,13,.55) 0%,rgba(23,17,13,0) 24%,rgba(23,17,13,0) 58%,var(--bg) 100%)}
+.hero .col{position:relative;z-index:1;padding-top:0;margin-top:-56px;padding-bottom:28px}
+.hero h1{font-size:clamp(3.2rem,15vw,5.6rem);line-height:.95}
+.hero__checks li{font-size:1.04rem}
+.babor{height:1.15em;width:auto;vertical-align:-.22em;margin:0 .15em;color:var(--cream)}
+.pcard{grid-template-columns:1.1fr 1fr;align-items:stretch;border:1px solid rgba(201,154,91,.35)}
+.pcard>div{padding:18px 12px}
+.pcard__l{flex-direction:row!important;gap:6px}
+.laurel{width:22px;height:48px;flex:none}
+.laurel--r{transform:scaleX(-1)}
+.pcard__mid{text-align:center}
+.pcard__stars{display:block;color:#b8894b;font-size:1rem;letter-spacing:3px;line-height:1}
+.pcard__score{margin-top:4px;font:600 2rem/1 'Cormorant Garamond',serif;color:#21170f;letter-spacing:-.01em}
+.pcard__score span{font-size:1.1rem;color:#7a6553;font-weight:500}
+.pcard small{display:block;margin-top:6px;font:500 .62rem/1.35 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7a6553}
+.pcard__r{flex-direction:row!important;gap:10px;text-align:left!important}
+.pcard__ico{flex:none;width:42px;height:42px;color:#2a1f18;margin:0}
+.pcard__ico svg{width:100%;height:100%}
+.pcard__r strong{display:block;font:600 .98rem/1.15 'Jost',sans-serif;color:#21170f}
+.pcard__r em{display:block;margin-top:3px;font:italic 500 1.02rem/1.2 'Cormorant Garamond',serif;color:#5b4637}
+.quizwrap{padding-top:22px}
+@media(max-width:380px){.pcard{grid-template-columns:1fr}.pcard>div+div{border-left:0;border-top:1px solid rgba(42,31,24,.15)}}
+@media(min-width:960px){
+.top{justify-content:flex-start}
+.hero{display:flex;min-height:640px;align-items:center}
+.hero__bg{position:absolute;inset:0 0 0 36%;height:auto;z-index:-1}
+.hero__bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(23,17,13,.7) 14%,rgba(23,17,13,0) 45%),linear-gradient(0deg,var(--bg) 0%,transparent 22%)}
+.hero .col{margin-top:0;padding-top:120px;padding-bottom:50px}
+.hero .col>*{max-width:560px}
+}
+
+/* v4b: light sections for contrast */
+.section--alt,.trust{background:#fbf8f3!important}
+.section--alt h2,.trust h2{color:#21170f!important}
+.section--alt .lead,.trust .lead{color:#6b5a4c}
+.section--alt .mirror p{color:#21170f;border-left-color:#c99a5b}
+.trust .head::before{background:#c99a5b}
+.trust .spot::before{border-color:#c99a5b}
+.section--alt .repeat{background:#fff;border:1px solid #eadfce;box-shadow:0 18px 40px rgba(42,31,24,.10)}
+.meet__img{border-color:#fff;box-shadow:0 0 0 1px #c99a5b,0 18px 36px rgba(42,31,24,.18)}
+
+/* v4c */
+.babor{display:inline-block;margin:0 .3em;font:600 1.18em/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.12em;color:var(--cream);height:auto;vertical-align:baseline}
+.babor__o{position:relative;display:inline-block}
+.babor__o::before{content:'';position:absolute;left:50%;top:-.28em;bottom:-.22em;width:1.5px;margin-left:-1px;background:currentColor}
+.babor__o::after{content:'';position:absolute;left:50%;top:-.5em;width:.32em;height:.2em;margin-left:-.17em;border-radius:50% 50% 20% 20%;background:currentColor}
+.hero__bg img{object-position:70% 55%}
+.hero__bg::after{background:linear-gradient(180deg,rgba(23,17,13,.8) 0%,rgba(23,17,13,.15) 26%,rgba(23,17,13,0) 55%,var(--bg) 100%)}
+.pcard>div{padding:16px 10px}
+.pcard__r{flex-direction:column!important;text-align:center!important;gap:6px}
+.pcard__ico{width:38px;height:38px}
+.pcard__r strong{font-size:.92rem}
+.pcard__r em{font-size:.98rem}
+.pcard small{font-size:.66rem}
+.laurel{width:18px;height:42px}
+@media(min-width:960px){.pcard__r{flex-direction:row!important;text-align:left!important;gap:12px}.pcard__ico{width:44px;height:44px}.pcard>div{padding:18px 16px}.hero__bg img{object-position:50% 40%}}
 </style>
 </head>
 <body>
 <header class="top">
 <img class="logo" src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta">
-<a class="tel" href="tel:+35699045740">+356 9904 5740</a>
 </header>
 
 <main id="landing">
 <section class="hero">
 <div class="hero__bg"><img src="/images/IMG_7930.jpg" alt="Facial treatment at Alchemy Valletta"></div>
 <div class="col">
-<p class="proof"><span>Chosen for Miss Malta contestants&#x27; facials</span></p>
-<h1><em>Your Best Skin,</em><br>Just in Time for New Year's Eve</h1>
+
+<h1><em>Tired,</em><br>Dull Skin?</h1>
 <svg class="brush" viewBox="0 0 190 14" aria-hidden="true"><defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#c99a5b" stop-opacity=".2"/><stop offset=".35" stop-color="#e2c08a"/><stop offset="1" stop-color="#a8763c" stop-opacity=".15"/></linearGradient></defs><path d="M2 9 C40 3 90 2 188 5 C120 7 60 9 10 12 Z" fill="url(#bg)"/></svg>
-<p class="hero__sub">Your skin deserves a facial treatment made specifically for its needs. Start with a free skin analysis today.</p>
-<ul class="hero__checks"><li>Facial made for your skin's needs</li><li>Free professional skin analysis</li><li>Premium <b>BABOR</b> skincare</li></ul>
+<p class="hero__sub">Restore your natural glow and feel confident in your skin again.</p>
+<ul class="hero__checks"><li>Personalised Facial Treatments</li><li>Professional Skin Analysis</li><li>Premium <span class="babor" aria-label="BABOR">BAB<span class="babor__o">O</span>R</span> Products</li></ul>
 <div class="pcard">
-<div><div class="pcard__laurel"><svg viewBox="0 0 16 34" aria-hidden="true"><g fill="#b8894b"><path d="M13 33C5 28 2 20 3 10" stroke="#b8894b" stroke-width="1.2" fill="none"/><ellipse cx="3" cy="8" rx="2" ry="4" transform="rotate(-15 3 8)"/><ellipse cx="6" cy="14" rx="2" ry="4" transform="rotate(-40 6 14)"/><ellipse cx="2.5" cy="16" rx="1.8" ry="3.6" transform="rotate(20 2.5 16)"/><ellipse cx="7" cy="21" rx="2" ry="4" transform="rotate(-50 7 21)"/><ellipse cx="3.5" cy="23" rx="1.8" ry="3.6" transform="rotate(25 3.5 23)"/><ellipse cx="9" cy="27" rx="2" ry="3.8" transform="rotate(-60 9 27)"/></g></svg><div><div class="pcard__stars"><i>&#9733;&#9733;&#9733;&#9733;&#9733;</i> 5.0</div><small>44 five-star Google reviews</small></div><svg style="transform:scaleX(-1)" viewBox="0 0 16 34" aria-hidden="true"><g fill="#b8894b"><path d="M13 33C5 28 2 20 3 10" stroke="#b8894b" stroke-width="1.2" fill="none"/><ellipse cx="3" cy="8" rx="2" ry="4" transform="rotate(-15 3 8)"/><ellipse cx="6" cy="14" rx="2" ry="4" transform="rotate(-40 6 14)"/><ellipse cx="2.5" cy="16" rx="1.8" ry="3.6" transform="rotate(20 2.5 16)"/><ellipse cx="7" cy="21" rx="2" ry="4" transform="rotate(-50 7 21)"/><ellipse cx="3.5" cy="23" rx="1.8" ry="3.6" transform="rotate(25 3.5 23)"/><ellipse cx="9" cy="27" rx="2" ry="3.8" transform="rotate(-60 9 27)"/></g></svg></div></div>
-<div><div class="pcard__ico" aria-hidden="true">✨</div><strong>Free Skin Analysis</strong><em>before your facial</em></div>
+<div class="pcard__l"><svg class="laurel" viewBox="0 0 28 60" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b37a"/><stop offset="1" stop-color="#9c6f36"/></linearGradient></defs><g fill="url(#lg)"><path d="M21 58C9 50 4 36 7 14" fill="none" stroke="url(#lg)" stroke-width="1.3" stroke-linecap="round"/><g transform="translate(7 13) rotate(-100)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 20) rotate(-140)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 21) rotate(-60)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 29) rotate(-150)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(9 30) rotate(-50)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 38) rotate(-155)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 38) rotate(-40)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 46) rotate(-160)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(14 45) rotate(-35)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(15 52) rotate(-165)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g></g></svg><div class="pcard__mid"><div class="pcard__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="pcard__score">5.0<span>/5</span></div><small>44 Google reviews</small></div><svg class="laurel laurel--r" viewBox="0 0 28 60" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b37a"/><stop offset="1" stop-color="#9c6f36"/></linearGradient></defs><g fill="url(#lg2)"><path d="M21 58C9 50 4 36 7 14" fill="none" stroke="url(#lg2)" stroke-width="1.3" stroke-linecap="round"/><g transform="translate(7 13) rotate(-100)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 20) rotate(-140)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 21) rotate(-60)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 29) rotate(-150)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(9 30) rotate(-50)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 38) rotate(-155)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 38) rotate(-40)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 46) rotate(-160)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(14 45) rotate(-35)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(15 52) rotate(-165)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g></g></svg></div>
+<div class="pcard__r"><span class="pcard__ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c-8 0-13 6-13 14 0 9 6 17 13 17s13-8 13-17c0-8-5-14-13-14z"/><path d="M11 18c5 0 10-3 13-8 3 5 8 8 13 8"/><path d="M18 24c1.5 1 3 1 4.5 0M25.5 24c1.5 1 3 1 4.5 0"/><path d="M21 31c2 1.2 4 1.2 6 0"/><path d="M15 37c-2 2-3 4-3 7M33 37c2 2 3 4 3 7"/><path d="M6 10l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM42 30l.8 1.6 1.6.8-1.6.8-.8 1.6-.8-1.6-1.6-.8 1.6-.8zM41 8l.6 1.2 1.2.6-1.2.6-.6 1.2-.6-1.2-1.2-.6 1.2-.6z"/></svg></span><div><strong>Complimentary<br>Skin Analysis</strong><em>with your treatment</em></div></div>
 </div>
-<a class="btn btn--hero" href="#quiz">Book my free skin analysis<span class="arr" aria-hidden="true">&rarr;</span></a>
 </div>
 </section>
 <section class="quizwrap">
@@ -384,7 +444,7 @@ h1 em,h2 em{font-style:italic;font-weight:500}
 <div class="head"><h2>What's in Your Glow Up</h2>
 <p class="lead">Most facials are picked from a menu. Yours starts with your skin.</p></div>
 <div class="stack">
-<img src="/images/IMG_7933.jpg" alt="Alchemy therapist giving an advanced facial">
+<img src="/images/IMG_7934.jpg" alt="Alchemy therapist giving an advanced facial">
 <ul><li><span class="tag">Free</span><strong>Skin analysis at our Skin Strategy Station</strong><span class="d">We look at your skin&#x27;s condition and what it needs now, before anything touches it.</span></li>
 <li><span class="tag">Free</span><strong>Your personal skin plan</strong><span class="d">One clear recommendation: which treatment, and why. You decide if you go ahead.</span></li>
 <li class="feat"><span class="tag">Your glow up treatment</span><strong>The Alchemy Tailored Signature Facial</strong><span class="d">A facial made only for your skin, with the products and techniques it needs on the day. Around 90 minutes just for you.</span></li>
