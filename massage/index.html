@@ -40,6 +40,37 @@ img{max-width:100%}
 .logo small{display:block;margin-top:5px;font:400 .8rem/1 'Jost',sans-serif;letter-spacing:.2em;color:var(--gold)}
 .top a.tel{font-size:.9rem;text-decoration:none;color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:8px 16px;white-space:nowrap}
 .hero{padding-block:12px 52px}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 16px 8px 12px;background:var(--white);border:1px solid var(--line);border-radius:999px;font-size:.92rem;color:var(--navy);text-decoration:none}
+.rating .g{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ivory);font:600 .9rem 'Jost',sans-serif;color:#4285f4}
+.rating .st{color:#e0a43a;letter-spacing:1px}
+.rating b{font-weight:500}
+.hero__quote{margin-top:22px;padding-left:16px;border-left:2px solid var(--gold-soft);font:italic 500 1.3rem/1.35 'Cormorant Garamond',serif;color:var(--navy)}
+.hero__quote cite{display:block;margin-top:4px;font:400 .85rem 'Jost',sans-serif;font-style:normal;color:var(--muted)}
+.score{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 22px;margin-top:26px;padding:24px 22px;background:var(--navy);color:var(--ivory);border-radius:22px}
+.score__num{grid-row:span 2;font:500 clamp(4rem,18vw,5.6rem)/.9 'Jost',sans-serif;letter-spacing:-.03em}
+.score__stars{color:#e8b74a;font-size:1.5rem;letter-spacing:3px}
+.score__txt{font-size:.98rem;line-height:1.4;color:#e9e1d4}
+.score__txt b{color:#fff;font-weight:500}
+.bars{grid-column:1/-1;display:grid;gap:5px;margin-top:14px;font-size:.8rem;color:#c9bfae}
+.bars div{display:grid;grid-template-columns:14px 1fr 22px;align-items:center;gap:10px}
+.bars i{display:block;height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.bars i::after{content:'';display:block;height:100%;width:var(--w);background:#e8b74a;border-radius:6px;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.reviews{display:grid;gap:14px;margin-top:18px}
+.review{position:relative;margin:0;padding:20px 20px 18px;background:var(--white);border-radius:18px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(27,37,51,.05)}
+.review header{display:flex;align-items:center;gap:12px}
+.review .av{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sand);color:var(--gold);font:600 1rem 'Jost',sans-serif}
+.review header div{line-height:1.25}
+.review header strong{display:block;font-weight:500;color:var(--navy)}
+.review header small{font-size:.8rem;color:var(--muted)}
+.review header .gl{margin-left:auto;font:600 .95rem 'Jost',sans-serif;color:#4285f4}
+.review .stars{display:block;margin-top:12px;color:#e0a43a;letter-spacing:2px}
+.review p{margin-top:6px;font:400 1rem/1.55 'Jost',sans-serif;color:var(--ink)}
+.review p mark{background:linear-gradient(transparent 60%,#f3e3c4 60%);color:inherit}
+.reviews__foot{margin-top:16px;font-size:.88rem;color:var(--muted);text-align:center}
+@media (min-width:900px){.reviews{grid-template-columns:1fr 1fr}.score{grid-template-columns:auto 1fr auto}.bars{grid-column:auto;grid-row:span 2;margin-top:0;min-width:220px}}
+@media (prefers-reduced-motion:reduce){.bars i::after{animation:none}}
+
 .proof{font-size:.9rem;color:var(--gold)}
 .hero h1{font-size:clamp(2.6rem,10vw,4rem);margin-top:10px}
 .hero__sub{margin-top:16px;color:var(--muted);max-width:34em}
@@ -166,11 +197,7 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 .cards--proof{margin-top:16px}
 .cards--proof .card{aspect-ratio:4/4.6}
 .cards--proof .card span{display:block}
-.reviews{display:grid;gap:16px;margin-top:26px}
-.review{margin:0;padding:22px 20px;background:var(--ivory);border-radius:18px;border:1px solid var(--line)}
 .stars{color:var(--gold);letter-spacing:.12em;font-size:1rem}
-.review p{margin-top:8px;font:italic 400 1.35rem/1.4 'Cormorant Garamond',serif;color:var(--navy)}
-.review cite{display:block;margin-top:10px;font-style:normal;color:var(--muted);font-size:.95rem}
 @media(min-width:960px){.cards--proof{grid-template-columns:repeat(3,minmax(0,1fr))}.cards--proof .card strong{font-size:1.35rem}}
 .opt{display:flex;align-items:center;gap:12px}
 .opt .em{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--white);font-size:1.15rem;line-height:1}
@@ -203,8 +230,9 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 <section class="hero">
 <div class="col">
 <p class="proof"><span>For Busy Professionals</span></p>
-<h1>Ready for a Holiday Reset? Get The Alchemy Signature Massage</h1>
-<p class="hero__sub">Stiff neck, tight shoulders, a head full of year-end lists? Get a full hour of relaxation to start the year with restored energy.</p>
+<h1>Melt Away a Year of Stress in One Hour</h1>
+<p class="hero__sub">Stiff neck, tight shoulders, a head full of year-end lists? The Alchemy Signature Massage gives you a full hour of relaxation to start the year with restored energy.</p>
+<a class="rating" href="#reviews"><span class="g">G</span><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><b>5.0</b> from 44 Google reviews</span></a>
 <div class="hero__img"><img src="/images/IMG_7936.jpg" alt="Relaxing treatment at Alchemy Valletta"></div>
 <form class="quiz" id="quiz" novalidate>
 <div class="quiz__who"><img class="mono" src="/images/W_jas_face.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
@@ -231,6 +259,7 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 <button type="button" class="back" id="quizBack" hidden>Back</button>
 </form>
 <div class="hero__ticks"><span>Private studio</span><span>11 massage styles</span><span>Open Sundays</span></div>
+<blockquote class="hero__quote">&ldquo;Honestly, the best massage I&#x27;ve ever had. My neck feels amazing!&rdquo;<cite>Verity B., Google review</cite></blockquote>
 </div>
 </section>
 
@@ -263,13 +292,20 @@ img.mono{object-fit:cover;padding:0;border:1px solid var(--gold-soft)}
 
 
 
-<section class="section section--light">
+<section class="section section--light" id="reviews">
 <div class="col">
-<div class="head"><h2>What Clients Say</h2>
-<p class="lead">Real reviews from Alchemy Valletta clients.</p></div>
-<div class="reviews"><blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I came in stressed and in pain and left one hour later light as a feather, completely relaxed.</p><cite>Elisa Ortner</cite></blockquote>
-<blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Probably the best massage I have ever had and I lived in South India for five years! Fantastic personalised unhurried service.</p><cite>Adrian Webb</cite></blockquote>
-<blockquote class="review"><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>What a massage by Yasminka! She tackled every pressure point delicately but very efficiently.</p><cite>Josianne Micallef</cite></blockquote></div>
+<div class="head"><h2>44 Clients. 44 Five-Star Reviews.</h2>
+<p class="lead">Here&#x27;s how people feel when they walk out of the studio.</p></div>
+<div class="score"><div class="score__num">5.0</div><div class="score__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="score__txt"><b>44 Google reviews.</b> Every single one is 5 stars.</div>
+<div class="bars" aria-hidden="true"><div>5<i style="--w:100%"></i>44</div><div>4<i style="--w:0%"></i>0</div><div>3<i style="--w:0%"></i>0</div><div>2<i style="--w:0%"></i>0</div><div>1<i style="--w:0%"></i>0</div></div></div>
+<div class="reviews"><blockquote class="review"><header><span class="av">VB</span><div><strong>Verity Barlow</strong><small>Couples massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Honestly, <mark>the best massage I&#x27;ve ever had</mark>. My neck feels amazing! We highly recommend everyone to go there! I want to fly back just for your massage!</p></blockquote>
+<blockquote class="review"><header><span class="av">CR</span><div><strong>Carol Rowley</strong><small>Hot stone massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>The warmth of the stones combined with their excellent technique <mark>completely melted away all my tension</mark>. I highly recommend them and will definitely be back!</p></blockquote>
+<blockquote class="review"><header><span class="av">EO</span><div><strong>Elisa Ortner</strong><small>Massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>I came in stressed and in pain and left one hour later <mark>light as a feather</mark>, completely relaxed.</p></blockquote>
+<blockquote class="review"><header><span class="av">MG</span><div><strong>Malik Grosos</strong><small>Massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>An amazing experience! Rebecca really knew what she was doing and applied pressure where was needed.</p></blockquote>
+<blockquote class="review"><header><span class="av">AW</span><div><strong>Adrian Webb</strong><small>Massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Probably the best massage I have ever had and I lived in South India for five years! Fantastic personalised unhurried service.</p></blockquote>
+<blockquote class="review"><header><span class="av">NH</span><div><strong>Nicole Hass</strong><small>Massage</small></div><span class="gl" aria-label="Google review">G</span></header><span class="stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>After my massage I feel rejuvenated and ready to take on the city. The girls were so friendly and attentive.</p></blockquote></div>
+<p class="reviews__foot">Real reviews from Alchemy Valletta's Google profile.</p>
+<a class="btn" href="#quiz">Find my massage time</a>
 </div>
 </section>
 
