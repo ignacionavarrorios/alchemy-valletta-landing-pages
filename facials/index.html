@@ -3,219 +3,211 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>New Year Glow Up | Alchemy Valletta</title>
+<title>Holiday Skin Glow Up | Alchemy Valletta</title>
 <meta name="description" content="Tired, dull skin? Book a facial tailored to your skin at Alchemy Valletta, with a complimentary skin analysis and premium BABOR products.">
-<meta name="theme-color" content="#16100c">
+<meta name="theme-color" content="#fdf8f6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/images/REF_HERO.jpg">
 <style>
-/* Matches the Meta ad: candlelit espresso ground, cream text, brushed-gold accents.
-   Dark sections carry the mood, cream sections carry the reading. */
+/* Soft and feminine: ivory and blush grounds, deep plum ink for contrast,
+   rose-gold accents. One deep plum band (reviews) and the footer for rhythm. */
 :root{
-  color-scheme:dark;
-  --bg:#16100c;--bg2:#1f1712;--bg3:#2a1f18;
-  --cream:#f6eee3;--cream2:#e9dece;--paper:#fbf7f1;--sand:#f1e7d9;
-  --txt:#d9ccbb;--txt2:#b9a996;--ink:#24190f;--ink2:#5e4b3c;--ink3:#86705d;
-  --gold:#e2c08a;--gold2:#c4975a;--gold3:#9c6f36;
-  --goldg:linear-gradient(135deg,#f0d9ae 0%,#d1a467 42%,#a9773d 100%);
-  --hair:rgba(226,192,138,.2);--hair2:#e6d8c5;
-  --r:20px;--shadow:0 24px 60px rgba(0,0,0,.4);
+  color-scheme:light;
+  --ivory:#fdf8f6;--blush:#f8ece9;--blush2:#f1dbd6;--white:#fff;
+  --plum:#3b1d2c;--plum2:#5b3d4c;--muted:#87697a;--deep:#2b1421;--deep2:#3a1f2e;
+  --rose:#c4836c;--rose2:#a9654f;--champ:#f1d9c4;
+  --roseg:linear-gradient(135deg,#f7dfcb 0%,#e3ae92 46%,#c48066 100%);
+  --line:#ecd9d3;
+  --r:20px;--shadow:0 20px 50px rgba(59,29,44,.12);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.65 'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;margin:0;color:var(--cream);text-wrap:balance}
-h1 em,h2 em{font-style:italic}
+body{margin:0;background:var(--ivory);color:var(--plum2);font:400 17px/1.65 'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;color:var(--plum);text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--rose2)}
 p{margin:0}
 a{color:inherit}
 img{display:block;max-width:100%;height:auto}
 button{font:inherit}
 [hidden]{display:none!important}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:6px}
 .wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:22px}
 .narrow{max-width:680px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 .74rem/1 'Jost',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 .74rem/1 'Jost',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--rose2)}
 .eyebrow::before{content:'';width:26px;height:1px;background:currentColor}
-.h2{font-size:clamp(2.3rem,7.4vw,3.6rem)}
-.lead{margin-top:16px;font-size:1.08rem;color:var(--txt2);max-width:34em}
-.light{background:var(--paper);color:var(--ink2)}
-.light h2,.light h3{color:var(--ink)}
-.light .lead{color:var(--ink2)}
+.h2{font-size:clamp(2.3rem,7.4vw,3.6rem);margin-top:12px}
+.lead{margin-top:16px;font-size:1.08rem;color:var(--plum2);max-width:34em}
 .section{padding-block:76px}
+.blush{background:var(--blush)}
+.dark{background:var(--deep);color:#e9d9df}
+.dark h2,.dark h3{color:#fff}
+.dark h2 em{color:var(--champ)}
+.dark .eyebrow{color:var(--champ)}
+.dark .lead{color:#d9c3cc}
 
-/* Gold button, same as the ad */
-.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:16px 28px;border:0;border-radius:999px;background:var(--goldg);color:#21160c;font:500 1.12rem/1.2 'Jost',sans-serif;letter-spacing:.01em;text-decoration:none;cursor:pointer;box-shadow:0 12px 30px rgba(196,151,90,.3),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.12);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
-.btn:hover{transform:translateY(-1px);filter:brightness(1.04);box-shadow:0 16px 38px rgba(196,151,90,.42),inset 0 1px 0 rgba(255,255,255,.5)}
-.btn:active{transform:translateY(0)}
+/* Rose-gold button */
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:58px;padding:15px 24px;border:0;border-radius:999px;background:var(--roseg);color:var(--plum);font:500 1.08rem/1.2 'Jost',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 12px 28px rgba(196,128,102,.32),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.03);box-shadow:0 16px 36px rgba(196,128,102,.42),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn:active{transform:none}
 .btn:disabled{opacity:.65;cursor:wait;transform:none}
 .btn svg{width:20px;height:20px;flex:none;transition:transform .2s ease}
 .btn:hover svg{transform:translateX(4px)}
-.btn-note{margin-top:10px;text-align:center;font-size:.88rem;color:var(--txt2)}
-.light .btn-note{color:var(--ink3)}
 
 /* ---------- HERO ---------- */
-.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--bg)}
-.hero__photo{position:relative;height:min(44svh,420px);z-index:-1}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ivory)}
+.hero__photo{position:relative;height:min(50svh,460px);z-index:-1}
 .hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
-.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,16,12,.72) 0%,rgba(22,16,12,0) 26%,rgba(22,16,12,0) 52%,var(--bg) 99%)}
-.brand{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:center;padding:16px 22px 0}
-.brand img{height:58px;width:auto;mix-blend-mode:screen}
-.hero__body{margin-top:-104px;padding-bottom:34px}
-.hero h1{font-size:clamp(3rem,14vw,5.6rem);line-height:.94;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(20,10,14,.55) 0%,rgba(20,10,14,0) 22%),linear-gradient(180deg,transparent 55%,rgba(253,248,246,.7) 80%,var(--ivory) 100%)}
+.brand{position:absolute;top:0;right:0;z-index:3;padding:14px 16px 0}
+.brand img{height:38px;width:auto;mix-blend-mode:screen}
+.hero__body{margin-top:-46px;padding-bottom:10px}
+.hero h1{font-size:clamp(3rem,14vw,5.6rem);line-height:.94;font-weight:600}
 .hero h1 em{display:block}
 .brush{display:block;width:210px;height:12px;margin:12px 0 0}
-.hero__sub{margin-top:10px;font-size:1.08rem;line-height:1.5;color:var(--cream2);max-width:26em}
-.ticks{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
-.ticks li{display:flex;align-items:center;gap:12px;color:var(--cream);font-size:1.04rem}
-.ticks li::before{content:'';flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--gold);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23e2c08a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.babor{font:600 1.12em/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;margin-left:.1em}
+.hero__sub{margin-top:12px;font-size:1.1rem;line-height:1.5;color:var(--plum2);max-width:26em}
+.ticks{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.ticks li{display:flex;align-items:center;gap:12px;color:var(--plum);font-size:1.04rem;font-weight:500}
+.ticks li::before{content:'';flex:none;width:24px;height:24px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5L17.5 8.5' fill='none' stroke='%233b1d2c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat,var(--roseg)}
+/* BABOR wordmark: serif caps, O split by a vertical stroke */
+.babor{display:inline-flex;align-items:center;margin-inline:.05em;font:700 1.08em/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;color:var(--plum)}
+.babor i{position:relative;font-style:normal}
+.babor i::after{content:'';position:absolute;left:50%;top:-.2em;bottom:-.2em;width:.09em;margin-left:-.12em;background:currentColor}
 
 /* proof card */
-.pcard{display:grid;grid-template-columns:1.05fr 1px 1fr;align-items:center;margin-top:16px;padding:10px 4px;border-radius:var(--r);background:linear-gradient(180deg,#fbf5ec,#efe3d1);border:1px solid rgba(196,151,90,.4);color:var(--ink);box-shadow:var(--shadow)}
-.pcard__rule{align-self:stretch;background:rgba(36,25,15,.16)}
+.pcard{display:grid;grid-template-columns:1.1fr 1px 1fr;align-items:center;margin-top:20px;padding:12px 6px;border-radius:var(--r);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow)}
+.pcard__rule{align-self:stretch;background:var(--line)}
 .pcard__rate{display:flex;align-items:center;justify-content:center;gap:4px}
 .laurel{width:17px;height:42px;flex:none}
 .laurel--r{transform:scaleX(-1)}
 .pcard__num{text-align:center;line-height:1}
-.pcard__stars{color:var(--gold3);font-size:.92rem;letter-spacing:2px}
-.pcard__score{margin-top:3px;font:600 1.9rem/1 'Jost',sans-serif;letter-spacing:-.02em;color:var(--ink)}
-.pcard__score span{font-weight:400;font-size:1rem;color:var(--ink3)}
-.pcard__num small{display:block;margin-top:5px;font:500 .6rem/1.3 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
-.pcard__gift{display:flex;align-items:center;gap:8px;padding-inline:10px}
-.pcard__gift svg{flex:none;width:34px;height:34px;color:var(--ink)}
-.pcard__gift div{line-height:1.15}
-.pcard__gift strong{font:600 .86rem/1.15 'Jost',sans-serif;color:var(--ink)}
-.pcard__gift em{font:italic 500 1rem/1.05 'Cormorant Garamond',serif;color:var(--ink2)}
-.hero .btn{margin-top:16px}
+.pcard__stars{color:var(--rose);font-size:.95rem;letter-spacing:2px}
+.pcard__score{margin-top:3px;font:600 1.9rem/1 'Jost',sans-serif;letter-spacing:-.02em;color:var(--plum)}
+.pcard__score span{font-weight:400;font-size:1.1rem;color:var(--muted)}
+.pcard__num small{display:block;margin-top:5px;font:500 .6rem/1.3 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pcard__gift{padding-inline:12px;text-align:center;font:600 1.3rem/1.1 'Cormorant Garamond',serif;color:var(--plum)}
+.pcard__gift small{display:block;margin-bottom:4px;font:600 .62rem/1 'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rose2)}
 
 @keyframes settle{from{transform:scale(1.08)}to{transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .hero__body>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
-.hero__body>:nth-child(2){animation-delay:.06s}.hero__body>:nth-child(3){animation-delay:.12s}.hero__body>:nth-child(4){animation-delay:.18s}.hero__body>:nth-child(5){animation-delay:.24s}.hero__body>:nth-child(6){animation-delay:.3s}.hero__body>:nth-child(7){animation-delay:.36s}
+.hero__body>:nth-child(2){animation-delay:.06s}.hero__body>:nth-child(3){animation-delay:.12s}.hero__body>:nth-child(4){animation-delay:.18s}.hero__body>:nth-child(5){animation-delay:.24s}
 
 /* ---------- QUIZ ---------- */
-.quizsec{padding:30px 0 72px;scroll-margin-top:8px}
-.quizsec__head{text-align:center;margin-bottom:22px}
-.quizsec__head h2{font-size:clamp(2rem,6.6vw,2.7rem)}
-.quizsec__head p{margin-top:8px;color:var(--txt2)}
-.quiz{position:relative;background:var(--cream);color:var(--ink);border-radius:24px;padding:22px 18px 20px;box-shadow:var(--shadow);border:1px solid rgba(226,192,138,.5)}
-.quiz__who{display:flex;align-items:center;gap:12px;font-size:.84rem;line-height:1.3;color:var(--ink3)}
-.quiz__who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 0 0 1px var(--gold2)}
-.quiz__who strong{display:block;font:600 1.2rem/1.1 'Cormorant Garamond',serif;color:var(--ink)}
-.quiz__count{margin-left:auto;font-size:.82rem;font-weight:500;color:var(--gold3);white-space:nowrap}
-.quiz__bar{height:4px;margin:16px 0 18px;border-radius:4px;background:#e4d6c3;overflow:hidden}
-.quiz__bar i{display:block;height:100%;width:0;background:var(--goldg);transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.quizsec{padding:34px 0 72px;scroll-margin-top:8px}
+.quizsec h2{text-align:center;margin-bottom:22px;font-size:clamp(2.1rem,7vw,2.9rem)}
+.quiz{position:relative;background:var(--white);color:var(--plum);border-radius:24px;padding:22px 18px 20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.quiz__who{display:flex;align-items:center;gap:12px;font-size:.84rem;line-height:1.3;color:var(--muted)}
+.quiz__who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 0 0 1px var(--rose)}
+.quiz__who strong{display:block;font:600 1.2rem/1.1 'Cormorant Garamond',serif;color:var(--plum)}
+.quiz__count{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--rose2);white-space:nowrap}
+.quiz__bar{height:4px;margin:16px 0 18px;border-radius:4px;background:var(--blush2);overflow:hidden}
+.quiz__bar i{display:block;height:100%;width:0;background:var(--roseg);transition:width .35s cubic-bezier(.2,.7,.2,1)}
 .q{animation:rise .35s ease both}
-.q__title{font:600 1.65rem/1.12 'Cormorant Garamond',serif;color:var(--ink);outline:none}
-.q__hint{margin-top:6px;font-size:.95rem;color:var(--ink2)}
+.q__title{font:600 1.65rem/1.12 'Cormorant Garamond',serif;color:var(--plum);outline:none}
+.q__hint{margin-top:6px;font-size:.95rem;color:var(--plum2)}
 .q__options{display:grid;gap:10px;margin-top:16px}
-.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:10px 16px 10px 10px;text-align:left;font:400 1.03rem/1.3 'Jost',sans-serif;color:var(--ink);background:#fff;border:1px solid #e6d8c5;border-radius:16px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .15s ease}
-.opt:hover{border-color:var(--gold2);background:#fffaf2}
+.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;padding:14px 18px;text-align:left;font:500 1.03rem/1.3 'Jost',sans-serif;color:var(--plum);background:var(--ivory);border:1px solid var(--line);border-radius:16px;cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+.opt:hover{border-color:var(--rose);background:var(--blush)}
 .opt:active{transform:scale(.99)}
-.opt .em{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--sand);font-size:1.15rem;line-height:1}
-.opt::after{content:'';margin-left:auto;flex:none;width:8px;height:8px;border-top:1.5px solid var(--gold2);border-right:1.5px solid var(--gold2);transform:rotate(45deg)}
-.field{display:block;margin-top:12px;font-size:.9rem;font-weight:500;color:var(--ink2)}
-.field input{display:block;width:100%;margin-top:6px;padding:14px 16px;font:400 16px 'Jost',sans-serif;color:var(--ink);background:#fff;border:1px solid #dccbb5;border-radius:14px;transition:border-color .15s ease,box-shadow .15s ease}
-.field input:focus{outline:none;border-color:var(--gold2);box-shadow:0 0 0 3px rgba(196,151,90,.2)}
+.opt::after{content:'';margin-left:auto;flex:none;width:8px;height:8px;border-top:1.5px solid var(--rose2);border-right:1.5px solid var(--rose2);transform:rotate(45deg)}
+.field{display:block;margin-top:12px;font-size:.9rem;font-weight:500;color:var(--plum2)}
+.field input{display:block;width:100%;margin-top:6px;padding:14px 16px;font:400 16px 'Jost',sans-serif;color:var(--plum);background:var(--ivory);border:1px solid #e2c9c2;border-radius:14px;transition:border-color .15s ease,box-shadow .15s ease}
+.field input:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(196,131,108,.2)}
 .quiz .btn{margin-top:18px}
-.back{display:inline-block;margin-top:12px;padding:6px 0;background:none;border:0;font-size:.9rem;color:var(--ink3);text-decoration:underline;cursor:pointer}
-.legal{margin-top:12px;font-size:.8rem;line-height:1.5;color:var(--ink3)}
-.assure{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:20px;font-size:.9rem;color:var(--txt2)}
-.assure span{display:inline-flex;align-items:center;gap:8px}
-.assure span::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.back{display:inline-block;margin-top:12px;padding:6px 0;background:none;border:0;font-size:.9rem;color:var(--muted);text-decoration:underline;cursor:pointer}
+.legal{margin-top:12px;font-size:.8rem;line-height:1.5;color:var(--muted)}
 
 /* ---------- SOUND FAMILIAR ---------- */
-.mirror{display:grid;gap:14px;margin-top:28px}
-.mirror p{padding:18px 20px;border-radius:16px;background:var(--bg2);border:1px solid var(--hair);font:italic 500 1.35rem/1.35 'Cormorant Garamond',serif;color:var(--cream)}
-.turn{margin-top:30px;padding-top:26px;border-top:1px solid var(--hair);font-size:1.1rem;color:var(--txt)}
-.turn strong{display:block;margin-top:10px;font:italic 500 1.9rem/1.15 'Cormorant Garamond',serif;color:var(--gold)}
+.mirror{display:grid;gap:12px;margin-top:28px}
+.mirror p{padding:18px 20px;border-radius:16px;background:var(--white);border-left:3px solid var(--rose);box-shadow:0 8px 24px rgba(59,29,44,.06);font:italic 500 1.35rem/1.35 'Cormorant Garamond',serif;color:var(--plum)}
+.turn{margin-top:28px;font-size:1.1rem;color:var(--plum2)}
+.turn strong{display:block;margin-top:10px;font:italic 600 2rem/1.15 'Cormorant Garamond',serif;color:var(--rose2)}
 
 /* ---------- OFFER ---------- */
 .gallery{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;margin-top:30px;height:min(108vw,520px)}
 .gallery img{width:100%;height:100%;object-fit:cover;border-radius:16px}
 .gallery img:first-child{grid-row:span 2;object-position:50% 40%}
 .offer{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:12px}
-.offer li{position:relative;padding:18px 20px 18px 62px;border-radius:18px;background:#fff;border:1px solid var(--hair2)}
-.offer li::before{content:'';position:absolute;left:18px;top:20px;width:28px;height:28px;border-radius:50%;background:var(--sand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%239c6f36' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.offer strong{display:block;font:600 1.4rem/1.2 'Cormorant Garamond',serif;color:var(--ink)}
-.offer span{display:block;margin-top:4px;color:var(--ink2)}
-.offer .tag{display:inline-block;margin:0 0 6px;padding:3px 11px;border-radius:999px;background:var(--sand);color:var(--gold3);font:600 .7rem/1.4 'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.offer li.feat{background:linear-gradient(160deg,#2f2219,#1b130e);border-color:var(--gold2);box-shadow:0 18px 40px rgba(36,25,15,.25)}
-.offer li.feat::before{background-color:rgba(226,192,138,.16);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3.2 3.2L17 9' fill='none' stroke='%23e2c08a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.offer li.feat strong{color:var(--gold);font-size:1.6rem}
-.offer li.feat span{color:var(--txt)}
-.offer li.feat .tag{background:var(--goldg);color:#21160c}
-.offer-foot{margin-top:22px;font:italic 500 1.4rem/1.3 'Cormorant Garamond',serif;color:var(--ink)}
-.light .btn{margin-top:24px}
+.offer li{padding:18px 20px;border-radius:18px;background:var(--white);border:1px solid var(--line)}
+.offer strong{display:block;font:600 1.45rem/1.2 'Cormorant Garamond',serif;color:var(--plum)}
+.offer span{display:block;margin-top:4px;color:var(--plum2)}
+.offer .tag{display:inline-block;margin:0 0 6px;padding:3px 11px;border-radius:999px;background:var(--blush);color:var(--rose2);font:600 .7rem/1.4 'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.offer li.feat{background:linear-gradient(160deg,var(--deep2),var(--deep));border-color:transparent;box-shadow:0 18px 40px rgba(43,20,33,.25)}
+.offer li.feat strong{color:#fff;font-size:1.65rem}
+.offer li.feat span{color:#e2cfd6}
+.offer li.feat .tag{background:var(--roseg);color:var(--plum)}
+.offer-foot{margin-top:22px;font:italic 600 1.4rem/1.3 'Cormorant Garamond',serif;color:var(--plum)}
+.offer-foot+.btn{margin-top:24px}
 
 /* ---------- REVIEWS ---------- */
-.score{display:flex;align-items:center;gap:20px;margin-top:28px;padding:22px;border-radius:var(--r);background:linear-gradient(160deg,#33251b,#1c140f);border:1px solid var(--hair)}
-.score__num{font:500 4.6rem/.9 'Jost',sans-serif;letter-spacing:-.04em;color:var(--cream)}
-.score__stars{color:var(--gold);font-size:1.3rem;letter-spacing:3px}
-.score__txt{margin-top:4px;font-size:.95rem;line-height:1.4;color:var(--txt)}
-.score__txt b{font-weight:500;color:var(--cream)}
+.score{display:flex;align-items:center;gap:20px;margin-top:28px;padding:22px;border-radius:var(--r);background:var(--deep2);border:1px solid rgba(241,217,196,.18)}
+.score__num{font:500 3.8rem/.9 'Jost',sans-serif;letter-spacing:-.03em;color:#fff;white-space:nowrap}
+.score__num span{font-size:.45em;color:#d9c3cc;letter-spacing:0}
+.score__stars{color:var(--champ);font-size:1.3rem;letter-spacing:3px}
+.score__txt{margin-top:4px;font-size:.95rem;line-height:1.4;color:#e2cfd6}
+.score__txt b{font-weight:500;color:#fff}
 .reviews{display:grid;gap:14px;margin-top:16px}
-.review{margin:0;padding:20px;border-radius:18px;background:var(--cream);color:var(--ink);box-shadow:0 14px 34px rgba(0,0,0,.3)}
+.review{margin:0;padding:20px;border-radius:18px;background:var(--white);color:var(--plum)}
 .review header{display:flex;align-items:center;gap:12px}
-.review .av{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ecdcc4;color:var(--gold3);font:600 .92rem 'Jost',sans-serif}
-.review header strong{display:block;font-weight:500;line-height:1.2}
-.review header small{font-size:.8rem;color:var(--ink3)}
+.review .av{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blush2);color:var(--rose2);font:600 .92rem 'Jost',sans-serif}
+.review header strong{display:block;font-weight:600;line-height:1.2}
+.review header small{font-size:.8rem;color:var(--muted)}
 .review .g{margin-left:auto;width:22px;height:22px}
 .review .stars{display:block;margin-top:12px;color:#e0a43a;letter-spacing:2px}
-.review p{margin-top:6px;font-size:1rem;line-height:1.55;color:var(--ink)}
-.review mark{background:linear-gradient(transparent 58%,#f2dcb3 58%);color:inherit}
-.reviews__foot{margin-top:16px;text-align:center;font-size:.86rem;color:var(--txt2)}
+.review p{margin-top:6px;font-size:1rem;line-height:1.55;color:var(--plum2)}
+.review mark{background:linear-gradient(transparent 58%,#f6d6cc 58%);color:var(--plum)}
+.reviews__foot{margin-top:16px;text-align:center;font-size:.86rem;color:#cdb5bf}
 #reviews .btn{margin-top:26px}
 
 /* ---------- JASMINKA + MISS MALTA ---------- */
 .founder{display:grid;gap:30px;align-items:center}
-.founder__pics{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.founder__pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .founder__pics figure{margin:0}
 .founder__pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 16px 16px}
 .founder__pics figure:first-child img{object-position:50% 20%}
 .founder__pics figure:last-child{margin-top:44px}
-.founder__pics figcaption{margin-top:10px;text-align:center;font-size:.82rem;line-height:1.35;color:var(--ink3)}
-.sponsor{display:flex;align-items:center;gap:14px;margin-top:22px;padding:16px 18px;border-radius:16px;background:#fff;border:1px solid var(--hair2)}
-.sponsor svg{flex:none;width:40px;height:40px;color:var(--gold3)}
-.sponsor strong{display:block;font:600 1.25rem/1.15 'Cormorant Garamond',serif;color:var(--ink)}
-.sponsor span{font-size:.9rem;color:var(--ink2)}
-.repeat{margin-top:28px;padding:22px 18px;border-radius:22px;background:var(--cream);border:1px solid var(--hair2);box-shadow:0 18px 40px rgba(36,25,15,.1);color:var(--ink)}
+.founder__pics figcaption{margin-top:10px;text-align:center;font-size:.82rem;line-height:1.35;color:var(--muted)}
+.sponsor{margin-top:22px;padding:16px 20px;border-radius:16px;background:var(--white);border-left:3px solid var(--rose)}
+.sponsor strong{display:block;font:600 1.3rem/1.15 'Cormorant Garamond',serif;color:var(--plum)}
+.sponsor span{font-size:.9rem;color:var(--plum2)}
+.repeat{margin-top:24px;padding:22px 18px;border-radius:22px;background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--plum)}
 
 /* ---------- STEPS ---------- */
 .steps{list-style:none;counter-reset:s;margin:30px 0 0;padding:0;display:grid;gap:12px}
-.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:4px 16px;padding:20px;border-radius:18px;background:var(--bg2);border:1px solid var(--hair)}
-.steps li::before{content:counter(s);grid-row:span 2;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--goldg);color:#21160c;font:600 1.15rem 'Jost',sans-serif}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:4px 16px;padding:20px;border-radius:18px;background:var(--white);border:1px solid var(--line)}
+.steps li::before{content:counter(s);grid-row:span 2;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--roseg);color:var(--plum);font:600 1.15rem 'Jost',sans-serif}
 .steps h3{font-size:1.5rem;align-self:end}
-.steps p{color:var(--txt2)}
-.when{margin-top:18px;padding:18px 20px;border-radius:16px;border:1px dashed rgba(226,192,138,.4);color:var(--txt)}
-.when strong{color:var(--gold);font-weight:500}
-.steps+.when+.btn{margin-top:24px}
+.steps p{color:var(--plum2)}
+.when{margin-top:16px;padding:18px 20px;border-radius:16px;background:var(--blush);color:var(--plum2)}
+.when strong{color:var(--plum);font-weight:600}
+.when+.btn{margin-top:24px}
 
 /* ---------- FAQ ---------- */
-.faq{margin-top:26px;border-top:1px solid var(--hair2)}
-.faq details{border-bottom:1px solid var(--hair2)}
-.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;list-style:none;cursor:pointer;font:600 1.35rem/1.25 'Cormorant Garamond',serif;color:var(--ink)}
+.faq{margin-top:26px;border-top:1px solid var(--blush2)}
+.faq details{border-bottom:1px solid var(--blush2)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;list-style:none;cursor:pointer;font:600 1.35rem/1.25 'Cormorant Garamond',serif;color:var(--plum)}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:'';flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(var(--gold3),var(--gold3)) center/10px 1.5px no-repeat,linear-gradient(var(--gold3),var(--gold3)) center/1.5px 10px no-repeat;transition:transform .2s ease}
+.faq summary::after{content:'';flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--rose);background:linear-gradient(var(--rose2),var(--rose2)) center/10px 1.5px no-repeat,linear-gradient(var(--rose2),var(--rose2)) center/1.5px 10px no-repeat;transition:transform .2s ease}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 0 20px;color:var(--ink2)}
-.ps{margin-top:30px;padding:22px;border-radius:18px;background:var(--sand);font:italic 500 1.3rem/1.45 'Cormorant Garamond',serif;color:var(--ink)}
+.faq details p{padding:0 0 20px;color:var(--plum2)}
+.ps{margin-top:30px;padding:22px;border-radius:18px;background:var(--white);font:italic 500 1.3rem/1.45 'Cormorant Garamond',serif;color:var(--plum)}
+.ps+.btn{margin-top:24px}
 
 /* ---------- FOOTER / STICKY / BOOK ---------- */
-.foot{padding:44px 0 110px;background:#0f0a07;color:var(--txt2);font-size:.92rem}
-.foot img{height:64px;width:auto;mix-blend-mode:screen;margin-bottom:16px}
+.foot{padding:44px 0 110px;background:var(--deep);color:#cdb5bf;font-size:.92rem}
+.foot img{height:56px;width:auto;mix-blend-mode:screen;margin-bottom:16px}
 .foot p+p{margin-top:4px}
-.foot a{color:var(--cream2)}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(22,16,12,.92);border-top:1px solid var(--hair);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease}
+.foot a{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(253,248,246,.94);border-top:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease}
 .sticky .btn{max-width:560px;margin:0 auto;min-height:54px}
 .sticky.off{transform:translateY(110%)}
 .book{padding:40px 0 80px}
-.book img.face{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 0 0 1px var(--gold2);margin-bottom:18px}
+.book img.face{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 0 0 1px var(--rose);margin-bottom:18px}
 .book h1{font-size:clamp(2.5rem,9vw,3.4rem);outline:none}
-.book__box{margin-top:26px;padding:24px 20px;border-radius:22px;background:var(--cream);color:var(--ink2)}
-.book__box strong{font:600 1.55rem 'Cormorant Garamond',serif;color:var(--ink)}
+.book__box{margin-top:26px;padding:24px 20px;border-radius:22px;background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--plum2)}
+.book__box strong{font:600 1.55rem 'Cormorant Garamond',serif;color:var(--plum)}
 .book__box p{margin-top:6px}
 .book__box .btn{margin-top:16px}
 
@@ -226,14 +218,14 @@ button{font:inherit}
 /* ---------- TABLET / DESKTOP ---------- */
 @media (min-width:760px){
   .wrap{padding-inline:40px}
-  .hero{display:flex;align-items:center;min-height:min(100svh,820px)}
-  .hero__photo{position:absolute;inset:0 0 0 38%;height:auto}
-  .hero__photo img{object-position:45% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}
-  .hero__photo::after{background:linear-gradient(180deg,rgba(22,16,12,.55) 0%,transparent 22%,transparent 80%,var(--bg) 100%)}
-  .brand{justify-content:flex-start;padding:26px 40px 0;max-width:1160px;margin-inline:auto}
-  .brand img{height:66px}
-  .hero__body{margin-top:0;padding-block:130px 70px}
-  .hero__body>*{max-width:520px}
+  .hero{display:flex;align-items:center;min-height:min(92svh,780px)}
+  .hero__photo{position:absolute;inset:0 0 0 40%;height:auto}
+  .hero__photo img{object-position:45% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}
+  .hero__photo::after{background:linear-gradient(200deg,rgba(20,10,14,.5) 0%,rgba(20,10,14,0) 25%),linear-gradient(0deg,var(--ivory) 0%,transparent 18%)}
+  .brand{padding:24px 32px 0}
+  .brand img{height:52px}
+  .hero__body{margin-top:0;padding-block:90px 60px}
+  .hero__body>*{max-width:500px}
   .hero h1{font-size:clamp(4.2rem,7.6vw,6.2rem)}
   .reviews{grid-template-columns:1fr 1fr}
   .quiz{padding:30px 30px 26px}
@@ -269,46 +261,41 @@ button{font:inherit}
   <div class="hero__photo"><img src="/images/REF_HERO.jpg" alt="A client glowing during a facial at Alchemy Valletta" width="654" height="705" fetchpriority="high"></div>
   <div class="wrap hero__body">
     <h1><em>Tired,</em> Dull Skin?</h1>
-    <svg class="brush" viewBox="0 0 210 12" aria-hidden="true"><defs><linearGradient id="brushG" x1="0" x2="1"><stop offset="0" stop-color="#c4975a" stop-opacity=".15"/><stop offset=".3" stop-color="#e9cc96"/><stop offset="1" stop-color="#a9773d" stop-opacity=".1"/></linearGradient></defs><path d="M2 8C46 2 104 1 208 4 136 6 70 8 10 11Z" fill="url(#brushG)"/></svg>
+    <svg class="brush" viewBox="0 0 210 12" aria-hidden="true"><defs><linearGradient id="brushG" x1="0" x2="1"><stop offset="0" stop-color="#e3ae92" stop-opacity=".15"/><stop offset=".3" stop-color="#d9957a"/><stop offset="1" stop-color="#c48066" stop-opacity=".1"/></linearGradient></defs><path d="M2 8C46 2 104 1 208 4 136 6 70 8 10 11Z" fill="url(#brushG)"/></svg>
     <p class="hero__sub">Restore your natural glow and feel confident in your skin again.</p>
     <ul class="ticks">
       <li>Personalised Facial Treatments</li>
       <li>Professional Skin Analysis</li>
-      <li>Premium <span class="babor">BABOR</span> Products</li>
+      <li>Premium <span class="babor" role="img" aria-label="BABOR">BAB<i>O</i>R</span> Products</li>
     </ul>
     <div class="pcard">
       <div class="pcard__rate">
         <svg class="laurel" viewBox="0 0 28 60" aria-hidden="true"><use href="#laurel"/></svg>
-        <div class="pcard__num"><div class="pcard__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="pcard__score">5.0<span>/5</span></div><small>44 Google reviews</small></div>
+        <div class="pcard__num"><div class="pcard__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="pcard__score">5<span>/5</span></div><small>44 Google reviews</small></div>
         <svg class="laurel laurel--r" viewBox="0 0 28 60" aria-hidden="true"><use href="#laurel"/></svg>
       </div>
       <span class="pcard__rule" aria-hidden="true"></span>
-      <div class="pcard__gift">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7c-7.5 0-12.5 5.6-12.5 13.2C11.5 29 17 37 24 37s12.5-8 12.5-16.8C36.5 12.6 31.5 7 24 7z"/><path d="M11.6 18.5c5 0 9.6-2.8 12.4-7.5 2.8 4.7 7.4 7.5 12.4 7.5"/><path d="M18 24c1.5 1 3 1 4.5 0M25.5 24c1.5 1 3 1 4.5 0M21 31c2 1.2 4 1.2 6 0M15 37c-2 2-3 4-3 7M33 37c2 2 3 4 3 7"/><path d="M6 10l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM42 28l.8 1.6 1.6.8-1.6.8-.8 1.6-.8-1.6-1.6-.8 1.6-.8z"/></svg>
-        <div><strong>Complimentary Skin Analysis</strong><br><em>with your treatment</em></div>
-      </div>
+      <p class="pcard__gift"><small>Complimentary</small>Skin Analysis</p>
     </div>
-    <a class="btn" href="#book-quiz">Book Your Facial Experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <p class="btn-note">2 quick questions, about 30 seconds.</p>
   </div>
 </section>
 
 <!-- QUIZ -->
 <section class="quizsec" id="book-quiz">
   <div class="wrap narrow">
-    <div class="quizsec__head"><span class="eyebrow">New Year Glow Up</span><h2>Let's plan your facial</h2><p>2 quick questions, then pick your time.</p></div>
+    <h2>Let&#x27;s plan your holiday skin <em>glow up</em></h2>
     <form class="quiz" id="quiz" novalidate>
       <div class="quiz__who"><img src="/images/W_jas_face.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
       <div class="quiz__bar"><i id="quizBar"></i></div>
       <div class="q" data-field="goal"><p class="q__title">What would you most like to change before the new year?</p><div class="q__options">
-        <button type="button" class="opt" data-value="Dull, tired-looking skin"><span class="em" aria-hidden="true">✨</span>Dull, tired-looking skin</button>
-        <button type="button" class="opt" data-value="Uneven tone or dark spots"><span class="em" aria-hidden="true">🌸</span>Uneven tone or dark spots</button>
-        <button type="button" class="opt" data-value="Skin that feels less firm"><span class="em" aria-hidden="true">💆‍♀️</span>Skin that feels less firm</button>
+        <button type="button" class="opt" data-value="Dull, tired-looking skin">Dull, tired-looking skin</button>
+        <button type="button" class="opt" data-value="Uneven tone or dark spots">Uneven tone or dark spots</button>
+        <button type="button" class="opt" data-value="Skin that feels less firm">Skin that feels less firm</button>
       </div></div>
       <div class="q" data-field="when" hidden><p class="q__title">When would you like to come in?</p><div class="q__options">
-        <button type="button" class="opt" data-value="This week"><span class="em" aria-hidden="true">⚡</span>This week</button>
-        <button type="button" class="opt" data-value="Next week"><span class="em" aria-hidden="true">📅</span>Next week</button>
-        <button type="button" class="opt" data-value="Before New Year&#x27;s Eve"><span class="em" aria-hidden="true">🥂</span>Before New Year&#x27;s Eve</button>
+        <button type="button" class="opt" data-value="This week">This week</button>
+        <button type="button" class="opt" data-value="Next week">Next week</button>
+        <button type="button" class="opt" data-value="Before New Year&#x27;s Eve">Before New Year&#x27;s Eve</button>
       </div></div>
       <div class="q" hidden>
         <p class="q__title">Where can we reach you?</p>
@@ -321,12 +308,11 @@ button{font:inherit}
       </div>
       <button type="button" class="back" id="quizBack" hidden>Back</button>
     </form>
-    <div class="assure"><span>Complimentary skin analysis</span><span>Non-invasive, no downtime</span></div>
   </div>
 </section>
 
 <!-- SOUND FAMILIAR -->
-<section class="section">
+<section class="section blush">
   <div class="wrap split">
     <div class="head"><span class="eyebrow">Sound familiar?</span><h2 class="h2">Your last facial felt <em>lovely.</em> Then nothing changed.</h2></div>
     <div>
@@ -341,7 +327,7 @@ button{font:inherit}
 </section>
 
 <!-- OFFER -->
-<section class="section light">
+<section class="section">
   <div class="wrap split">
     <div class="head">
       <span class="eyebrow">Your glow up</span>
@@ -358,7 +344,7 @@ button{font:inherit}
         <li><span class="tag">Complimentary</span><strong>Professional skin analysis</strong><span>At our Skin Strategy Station we look at your skin&#x27;s condition and what it needs now, before anything touches it.</span></li>
         <li><span class="tag">Complimentary</span><strong>Your personal skin plan</strong><span>One clear recommendation: which treatment, and why. You decide if you go ahead.</span></li>
         <li class="feat"><span class="tag">Your treatment</span><strong>The Alchemy Tailored Signature Facial</strong><span>A facial made only for your skin, with the products and techniques it needs on the day. Around 90 minutes just for you.</span></li>
-        <li><strong>Premium BABOR products</strong><span>BABOR and the professional brands we trust, the same care behind our Miss Malta facials.</span></li>
+        <li><strong>Premium <span class="babor" role="img" aria-label="BABOR" style="display:inline-flex;margin:0">BAB<i>O</i>R</span> products</strong><span>BABOR and the professional brands we trust, the same care behind our Miss Malta facials.</span></li>
         <li><strong>Your own private room</strong><span>It&#x27;s just you and your therapist, so you can fully relax.</span></li>
       </ul>
       <p class="offer-foot">Your skin analysis and personal plan are complimentary.</p>
@@ -368,10 +354,10 @@ button{font:inherit}
 </section>
 
 <!-- REVIEWS -->
-<section class="section" id="reviews">
+<section class="section dark" id="reviews">
   <div class="wrap">
     <div class="head narrow" style="padding:0"><span class="eyebrow">Google reviews</span><h2 class="h2">44 reviews. <em>Every one five stars.</em></h2><p class="lead">What women say after their facial at Alchemy.</p></div>
-    <div class="score"><div class="score__num">5.0</div><div><div class="score__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="score__txt"><b>44 Google reviews</b> for Alchemy Valletta, all 5 stars.</p></div></div>
+    <div class="score"><div class="score__num">5<span>/5</span></div><div><div class="score__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="score__txt"><b>44 Google reviews</b> for Alchemy Valletta, all 5 stars.</p></div></div>
     <div class="reviews">
       <blockquote class="review"><header><span class="av">KB</span><div><strong>Katherine Barwig</strong><small>Facial</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google review"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>This was absolutely the best facial experience I have EVER had! The service and expertise that their aestheticians bring is unlike anywhere I&#x27;ve ever visited. The booking process is easy and I left with <mark>incredibly glowing skin</mark>.</p></blockquote>
       <blockquote class="review"><header><span class="av">NH</span><div><strong>Nicole Hass</strong><small>Facial and massage</small></div><svg class="g" viewBox="0 0 48 48" aria-label="Google review"><use href="#glogo"/></svg></header><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>The girls were so friendly and attentive. <mark>My facial left me glowing</mark> and they provided me with one of the best massages I&#x27;ve ever had.</p></blockquote>
@@ -386,7 +372,7 @@ button{font:inherit}
 </section>
 
 <!-- FOUNDER -->
-<section class="section light">
+<section class="section blush">
   <div class="wrap founder">
     <div class="founder__pics">
       <figure><img src="/images/W_jasminka.jpg" alt="Jasminka, founder of Alchemy Valletta" loading="lazy" width="400" height="600"><figcaption>Jasminka, founder</figcaption></figure>
@@ -396,7 +382,7 @@ button{font:inherit}
       <span class="eyebrow">Meet Jasminka</span>
       <h2 class="h2">The face behind <em>every</em> plan</h2>
       <p class="lead">Jasminka founded Alchemy to give every face its own strategy. She and her team look at your skin, explain what it needs and plan your glow up with you.</p>
-      <div class="sponsor"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 34l4-18 8 9 4-13 4 13 8-9 4 18z"/><path d="M8 38h32"/><circle cx="12" cy="14" r="2"/><circle cx="24" cy="10" r="2"/><circle cx="36" cy="14" r="2"/></svg><div><strong>Beauty and Wellness Sponsor of Miss Malta</strong><span>Official partner of the Miss Malta pageant.</span></div></div>
+      <div class="sponsor"><strong>Beauty and Wellness Sponsor of Miss Malta</strong><span>Official partner of the Miss Malta pageant.</span></div>
       <div class="repeat" data-repeat></div>
     </div>
   </div>
@@ -410,7 +396,7 @@ button{font:inherit}
       <ol class="steps">
         <li><h3>Answer 2 quick questions</h3><p>They tell us about your skin before you arrive.</p></li>
         <li><h3>Pick a time or get a call</h3><p>Book online in a minute, or we&#x27;ll call you to find a slot.</p></li>
-        <li><h3>Analysis, plan and facial</h3><p>Your skin analysis is complimentary with your treatment.</p></li>
+        <li><h3>Analysis, plan and facial</h3><p>Your skin analysis is complimentary.</p></li>
       </ol>
       <p class="when"><strong>Want to glow for Christmas or New Year&#x27;s Eve?</strong> Book your facial early in December to get the date you want.</p>
       <a class="btn" href="#book-quiz">Book Your Facial Experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -419,12 +405,12 @@ button{font:inherit}
 </section>
 
 <!-- FAQ -->
-<section class="section light">
+<section class="section blush">
   <div class="wrap split">
     <div class="head"><span class="eyebrow">Questions</span><h2 class="h2">Before you book</h2></div>
     <div>
       <div class="faq">
-        <details><summary>Is the skin analysis really complimentary?</summary><p>Yes. Your skin analysis and personal plan come with your treatment at no extra cost.</p></details>
+        <details><summary>Is the skin analysis really complimentary?</summary><p>Yes. Your skin analysis and personal plan come at no extra cost.</p></details>
         <details><summary>Will you try to sell me products?</summary><p>No. You get one honest recommendation. What you do with it is up to you.</p></details>
         <details><summary>I don&#x27;t know which facial I need.</summary><p>That&#x27;s exactly what the analysis is for. We look at your skin first and recommend what fits.</p></details>
         <details><summary>Is Alchemy a clinic? Are there needles?</summary><p>Alchemy is an advanced skin care centre and spa. This facial is non-invasive: no needles and no downtime.</p></details>
@@ -456,7 +442,7 @@ button{font:inherit}
 
 <footer class="foot">
   <div class="wrap">
-    <img src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta" width="138" height="64" loading="lazy">
+    <img src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta" width="121" height="56" loading="lazy">
     <p>Alchemy Valletta, Old Mint Street 39, Valletta, Malta</p>
     <p><a href="tel:+35699045740">+356 9904 5740</a> · <a href="mailto:valletta@alchemyspa.online">valletta@alchemyspa.online</a></p>
     <p>Monday to Wednesday and Friday, 10:00 to 19:30. Saturday and Sunday, 10:00 to 17:30. Closed on Thursdays.</p>
@@ -466,7 +452,7 @@ button{font:inherit}
 
 <!-- shared SVG symbols -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs><linearGradient id="lgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b37a"/><stop offset="1" stop-color="#9c6f36"/></linearGradient></defs>
+  <defs><linearGradient id="lgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3ae92"/><stop offset="1" stop-color="#a9654f"/></linearGradient></defs>
   <symbol id="laurel" viewBox="0 0 28 60"><g fill="url(#lgG)"><path d="M21 58C9 50 4 36 7 14" fill="none" stroke="url(#lgG)" stroke-width="1.3" stroke-linecap="round"/><g transform="translate(7 13) rotate(-100)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 20) rotate(-140)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 21) rotate(-60)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(6 29) rotate(-150)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(9 30) rotate(-50)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(8 38) rotate(-155)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 38) rotate(-40)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(11 46) rotate(-160)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(14 45) rotate(-35)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g><g transform="translate(15 52) rotate(-165)"><path d="M0 0c3-3 8-3 11 0-3 3-8 3-11 0z"/></g></g></symbol>
   <symbol id="glogo" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
 </svg>
@@ -484,6 +470,7 @@ button{font:inherit}
   var sticky = document.getElementById('sticky');
   var answers = {};
   var current = 0;
+  var watcher;
 
   // Second entry point lower on the page: a copy of question 1.
   document.querySelectorAll('[data-repeat]').forEach(function (slot) {
@@ -497,9 +484,9 @@ button{font:inherit}
     }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
     document.querySelectorAll('.section .head, .mirror p, .turn, .offer li, .gallery, .score, .review, .founder__pics, .sponsor, .steps li, .faq, .ps').forEach(function (el) { el.classList.add('reveal'); rv.observe(el); });
 
-    // Sticky CTA hides while the hero button, the quiz or the repeat quiz is on screen.
+    // Sticky CTA hides while the hero, the quiz, the repeat quiz or another button is on screen.
     var inView = new Set();
-    var watcher = new IntersectionObserver(function (entries) {
+    watcher = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) inView.add(e.target); else inView.delete(e.target); });
       sticky.classList.toggle('off', inView.size > 0);
     });
