@@ -386,6 +386,29 @@ h1 em,h2 em{font-style:italic;font-weight:500}
 .pcard small{font-size:.66rem}
 .laurel{width:18px;height:42px}
 @media(min-width:960px){.pcard__r{flex-direction:row!important;text-align:left!important;gap:12px}.pcard__ico{width:44px;height:44px}.pcard>div{padding:18px 16px}.hero__bg img{object-position:50% 40%}}
+
+/* v5: hero fits one screen, warm photo */
+.hero__bg{height:min(46svh,420px)}
+.hero__bg img{object-position:50% 38%;filter:sepia(.28) saturate(1.2) brightness(.82) contrast(1.08)}
+.hero__bg::after{background:linear-gradient(180deg,rgba(23,17,13,.75) 0%,rgba(23,17,13,0) 28%,rgba(23,17,13,0) 50%,var(--bg) 100%)}
+.hero .col{margin-top:-70px}
+.hero h1{font-size:clamp(2.9rem,13vw,4.6rem)}
+.brush{margin:10px 0 2px}
+.hero__checks{margin-top:14px;gap:8px}
+.pcard{margin-top:18px}
+@media(min-width:640px){
+.top{justify-content:flex-start;padding-inline:32px}
+.hero{display:flex;min-height:min(92svh,760px);align-items:center}
+.hero__bg{position:absolute;inset:0 0 0 34%;height:auto;z-index:-1}
+.hero__bg img{object-position:40% 40%}
+.hero__bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(23,17,13,.75) 16%,rgba(23,17,13,0) 48%),linear-gradient(0deg,var(--bg) 0%,transparent 22%),linear-gradient(180deg,rgba(23,17,13,.5) 0%,transparent 20%)}
+.hero .col{margin-top:0;padding-top:110px;padding-bottom:50px;max-width:1120px;padding-inline:32px}
+.hero .col>*{max-width:min(540px,62vw)}
+}
+
+.pcard__score{font:500 1.85rem/1 'Jost',sans-serif;letter-spacing:-.02em}
+.pcard__score span{font:400 1rem 'Jost',sans-serif}
+@media(min-width:640px) and (max-width:1100px){.hero .col>*{max-width:min(520px,54vw)}.hero__bg{left:40%}}
 </style>
 </head>
 <body>
@@ -395,7 +418,7 @@ h1 em,h2 em{font-style:italic;font-weight:500}
 
 <main id="landing">
 <section class="hero">
-<div class="hero__bg"><img src="/images/IMG_7930.jpg" alt="Facial treatment at Alchemy Valletta"></div>
+<div class="hero__bg"><img src="/images/IMG_7934.jpg" alt="Facial treatment at Alchemy Valletta"></div>
 <div class="col">
 
 <h1><em>Tired,</em><br>Dull Skin?</h1>
@@ -444,7 +467,7 @@ h1 em,h2 em{font-style:italic;font-weight:500}
 <div class="head"><h2>What's in Your Glow Up</h2>
 <p class="lead">Most facials are picked from a menu. Yours starts with your skin.</p></div>
 <div class="stack">
-<img src="/images/IMG_7934.jpg" alt="Alchemy therapist giving an advanced facial">
+<img src="/images/IMG_7929.jpg" alt="Alchemy therapist giving an advanced facial">
 <ul><li><span class="tag">Free</span><strong>Skin analysis at our Skin Strategy Station</strong><span class="d">We look at your skin&#x27;s condition and what it needs now, before anything touches it.</span></li>
 <li><span class="tag">Free</span><strong>Your personal skin plan</strong><span class="d">One clear recommendation: which treatment, and why. You decide if you go ahead.</span></li>
 <li class="feat"><span class="tag">Your glow up treatment</span><strong>The Alchemy Tailored Signature Facial</strong><span class="d">A facial made only for your skin, with the products and techniques it needs on the day. Around 90 minutes just for you.</span></li>
