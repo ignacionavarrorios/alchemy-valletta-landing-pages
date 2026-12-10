@@ -9,7 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/images/alchemy-facial-glowing-skin-treatment.jpg">
+<link rel="preload" as="image" href="/images/alchemy-facial-glowing-skin-hero-mobile.jpg" media="(max-width:759px)">
+<link rel="preload" as="image" href="/images/alchemy-facial-glowing-skin-hero-desktop.jpg" media="(min-width:760px)">
 <style>
 /* Alchemy brand: navy ink, gold accents, beige and ivory grounds (matches the new alchemyspa.online). */
 :root{
@@ -60,6 +61,7 @@ button{font:inherit}
 /* ---------- HERO ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ivory)}
 .hero__photo{position:relative;height:min(50svh,460px);z-index:-1}
+.hero__photo picture{display:block;height:100%}
 .hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 97%);mask-image:linear-gradient(180deg,#000 62%,transparent 97%)}
 .hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(16,22,34,.35) 0%,rgba(16,22,34,0) 22%),linear-gradient(180deg,transparent 55%,rgba(247,242,236,.75) 76%,var(--ivory) 95%)}
 .brand{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 18px;background:var(--deep)}
@@ -260,7 +262,7 @@ button{font:inherit}
 <!-- HERO: same promise, checks and proof as the ad -->
 <section class="hero">
   <header class="brand"><img src="/images/alchemy-logo-gold.png" alt="Alchemy logo" width="129" height="60"></header>
-  <div class="hero__photo"><img src="/images/alchemy-facial-glowing-skin-treatment.jpg" alt="A client with glowing skin relaxing during a facial treatment at Alchemy Valletta" width="768" height="810" fetchpriority="high" style="object-position:62% 20%"></div>
+  <div class="hero__photo"><picture><source media="(min-width:760px)" srcset="/images/alchemy-facial-glowing-skin-hero-desktop.jpg" width="660" height="550"><img src="/images/alchemy-facial-glowing-skin-hero-mobile.jpg" alt="A client with glowing skin relaxing during a facial treatment at Alchemy Valletta" width="560" height="600" fetchpriority="high" style="object-position:50% 50%"></picture></div>
   <div class="wrap hero__body">
     <h1><em>Tired of</em> Dull Skin?</h1>
     <svg class="brush" viewBox="0 0 210 12" aria-hidden="true"><defs><linearGradient id="brushG" x1="0" x2="1"><stop offset="0" stop-color="#ddb57c" stop-opacity=".15"/><stop offset=".3" stop-color="#d1a865"/><stop offset="1" stop-color="#b9894c" stop-opacity=".1"/></linearGradient></defs><path d="M2 8C46 2 104 1 208 4 136 6 70 8 10 11Z" fill="url(#brushG)"/></svg>
