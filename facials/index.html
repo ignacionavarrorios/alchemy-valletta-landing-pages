@@ -4,23 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Holiday Skin Glow Up | Alchemy Valletta</title>
-<meta name="description" content="Tired, dull skin? Book a facial tailored to your skin at Alchemy Valletta, with a complimentary skin analysis and premium BABOR products.">
-<meta name="theme-color" content="#fdf8f6">
+<meta name="description" content="Tired, dull skin? Book a facial tailored to your skin at Alchemy Valletta, with a complimentary skin analysis and professional-grade skincare chosen for your skin.">
+<meta name="theme-color" content="#1e2738">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/images/REF_HERO.jpg">
+<link rel="preload" as="image" href="/images/alchemy-facial-face-and-scalp-massage.jpg">
 <style>
-/* Soft and feminine: ivory and blush grounds, deep plum ink for contrast,
-   rose-gold accents. One deep plum band (reviews) and the footer for rhythm. */
+/* Alchemy brand: navy ink, gold accents, beige and ivory grounds (matches the new alchemyspa.online). */
 :root{
   color-scheme:light;
-  --ivory:#fdf8f6;--blush:#f8ece9;--blush2:#f1dbd6;--white:#fff;
-  --plum:#3b1d2c;--plum2:#5b3d4c;--muted:#87697a;--deep:#2b1421;--deep2:#3a1f2e;
-  --rose:#c9a066;--rose2:#8f6a32;--champ:#f0dcb6;
-  --roseg:linear-gradient(135deg,#f6e4c4 0%,#ddb57c 46%,#b9894c 100%);
-  --line:#ecd9d3;
-  --r:20px;--shadow:0 20px 50px rgba(59,29,44,.12);
+  --ivory:#f7f2ec;--blush:#efebe0;--blush2:#e2dccd;--white:#fff;
+  --plum:#1e2738;--plum2:#3a4357;--muted:#6b7385;--deep:#1e2738;--deep2:#2a3348;
+  --rose:#b8935a;--rose2:#86672f;--champ:#e3cc9c;
+  --roseg:linear-gradient(135deg,#f1dfb8 0%,#d4b075 46%,#b08848 100%);
+  --line:#e4ddd0;
+  --r:20px;--shadow:0 20px 50px rgba(30,39,56,.12);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -41,15 +40,18 @@ button{font:inherit}
 .lead{margin-top:16px;font-size:1.08rem;color:var(--plum2);max-width:34em}
 .section{padding-block:76px}
 .blush{background:var(--blush)}
-.dark{background:var(--deep);color:#e9d9df}
+.dark{background:var(--deep);color:#dfe3ea}
 .dark h2,.dark h3{color:#fff}
 .dark h2 em{color:var(--champ)}
 .dark .eyebrow{color:var(--champ)}
-.dark .lead{color:#d9c3cc}
+.dark .lead{color:#c6ccd8}
 
 /* Rose-gold button */
-.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:58px;padding:15px 24px;border:0;border-radius:999px;background:var(--roseg);color:var(--plum);font:500 1.08rem/1.2 'Jost',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 12px 28px rgba(185,137,76,.3),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
-.btn:hover{transform:translateY(-1px);filter:brightness(1.03);box-shadow:0 16px 36px rgba(185,137,76,.4),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:58px;padding:15px 24px;border:0;border-radius:999px;background:var(--deep);color:#fff;font:500 1.08rem/1.2 'Jost',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 12px 28px rgba(30,39,56,.22),inset 0 0 0 1px rgba(212,176,117,.55);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.15);box-shadow:0 16px 36px rgba(30,39,56,.3),inset 0 0 0 1px rgba(212,176,117,.8)}
+.btn svg{color:var(--champ)}
+.dark .btn{background:var(--roseg);color:var(--plum)}
+.dark .btn svg{color:var(--plum)}
 .btn:active{transform:none}
 .btn:disabled{opacity:.65;cursor:wait;transform:none}
 .btn svg{width:20px;height:20px;flex:none;transition:transform .2s ease}
@@ -59,9 +61,9 @@ button{font:inherit}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--ivory)}
 .hero__photo{position:relative;height:min(50svh,460px);z-index:-1}
 .hero__photo img{width:100%;height:100%;object-fit:cover;object-position:58% 30%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 97%);mask-image:linear-gradient(180deg,#000 62%,transparent 97%)}
-.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(20,10,14,.55) 0%,rgba(20,10,14,0) 22%),linear-gradient(180deg,transparent 55%,rgba(253,248,246,.75) 76%,var(--ivory) 95%)}
-.brand{position:absolute;top:0;right:0;z-index:3;padding:14px 16px 0}
-.brand img{height:38px;width:auto;mix-blend-mode:screen}
+.hero__photo::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(16,22,34,.35) 0%,rgba(16,22,34,0) 22%),linear-gradient(180deg,transparent 55%,rgba(247,242,236,.75) 76%,var(--ivory) 95%)}
+.brand{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 18px;background:var(--deep)}
+.brand img{height:48px;width:auto}
 .hero__body{margin-top:-46px;padding-bottom:10px}
 .hero h1{font-size:clamp(3rem,14vw,5.6rem);line-height:.94;font-weight:600}
 .hero h1 em{display:block}
@@ -69,11 +71,7 @@ button{font:inherit}
 .hero__sub{margin-top:12px;font-size:1.1rem;line-height:1.5;color:var(--plum2);max-width:26em}
 .ticks{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
 .ticks li{display:flex;align-items:center;gap:12px;color:var(--plum);font-size:1.04rem;font-weight:500}
-.ticks li::before{content:'';flex:none;width:24px;height:24px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5L17.5 8.5' fill='none' stroke='%233b1d2c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat,var(--roseg)}
-/* BABOR wordmark: serif caps, O split by a vertical stroke */
-.babor{display:inline-flex;align-items:center;margin-inline:.05em;font:700 1.08em/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;color:var(--plum)}
-.babor i{position:relative;font-style:normal}
-.babor i::after{content:'';position:absolute;left:50%;top:-.2em;bottom:-.2em;width:.09em;margin-left:-.12em;background:currentColor}
+.ticks li::before{content:'';flex:none;width:24px;height:24px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.5 3.5L17.5 8.5' fill='none' stroke='%231e2738' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat,var(--roseg)}
 
 /* proof card */
 .pcard{display:grid;grid-template-columns:1.1fr 1px 1fr;align-items:center;margin-top:16px;padding:12px 6px;border-radius:var(--r);background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow)}
@@ -113,7 +111,7 @@ button{font:inherit}
 .opt:active{transform:scale(.99)}
 .opt::after{content:'';margin-left:auto;flex:none;width:8px;height:8px;border-top:1.5px solid var(--rose2);border-right:1.5px solid var(--rose2);transform:rotate(45deg)}
 .field{display:block;margin-top:12px;font-size:.9rem;font-weight:500;color:var(--plum2)}
-.field input{display:block;width:100%;margin-top:6px;padding:14px 16px;font:400 16px 'Jost',sans-serif;color:var(--plum);background:var(--ivory);border:1px solid #e2c9c2;border-radius:14px;transition:border-color .15s ease,box-shadow .15s ease}
+.field input{display:block;width:100%;margin-top:6px;padding:14px 16px;font:400 16px 'Jost',sans-serif;color:var(--plum);background:var(--ivory);border:1px solid #d8cfbd;border-radius:14px;transition:border-color .15s ease,box-shadow .15s ease}
 .field input:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(201,160,102,.22)}
 .quiz .btn{margin-top:18px}
 .back{display:inline-block;margin-top:12px;padding:6px 0;background:none;border:0;font-size:.9rem;color:var(--muted);text-decoration:underline;cursor:pointer}
@@ -121,7 +119,7 @@ button{font:inherit}
 
 /* ---------- SOUND FAMILIAR ---------- */
 .mirror{display:grid;gap:12px;margin-top:28px}
-.mirror p{padding:18px 20px;border-radius:16px;background:var(--white);border-left:3px solid var(--rose);box-shadow:0 8px 24px rgba(59,29,44,.06);font:italic 500 1.35rem/1.35 'Cormorant Garamond',serif;color:var(--plum)}
+.mirror p{padding:18px 20px;border-radius:16px;background:var(--white);border-left:3px solid var(--rose);box-shadow:0 8px 24px rgba(30,39,56,.06);font:italic 500 1.35rem/1.35 'Cormorant Garamond',serif;color:var(--plum)}
 .turn{margin-top:28px;font-size:1.1rem;color:var(--plum2)}
 .turn strong{display:block;margin-top:10px;font:italic 600 2rem/1.15 'Cormorant Garamond',serif;color:var(--rose2)}
 
@@ -134,19 +132,23 @@ button{font:inherit}
 .offer strong{display:block;font:600 1.45rem/1.2 'Cormorant Garamond',serif;color:var(--plum)}
 .offer span{display:block;margin-top:4px;color:var(--plum2)}
 .offer .tag{display:inline-block;margin:0 0 6px;padding:3px 11px;border-radius:999px;background:var(--blush);color:var(--rose2);font:600 .7rem/1.4 'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.offer li.feat{background:linear-gradient(160deg,var(--deep2),var(--deep));border-color:transparent;box-shadow:0 18px 40px rgba(43,20,33,.25)}
+.offer li.feat{background:linear-gradient(160deg,var(--deep2),var(--deep));border-color:transparent;box-shadow:0 18px 40px rgba(30,39,56,.25)}
 .offer li.feat strong{color:#fff;font-size:1.65rem}
-.offer li.feat span{color:#e2cfd6}
+.offer li.feat span{color:#d3d8e2}
 .offer li.feat .tag{background:var(--roseg);color:var(--plum)}
+.xmas{display:grid;gap:4px;margin-top:22px;padding:22px 22px 20px;border-radius:18px;background:var(--deep);border:1px solid rgba(212,176,117,.6);text-align:center}
+.xmas__tag{justify-self:center;padding:4px 12px;border-radius:999px;background:var(--roseg);color:var(--plum);font:600 .72rem/1.4 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.xmas__price{margin-top:8px;font:600 2rem/1.1 'Cormorant Garamond',serif;color:#fff}
+.xmas__terms{font-size:.95rem;color:var(--champ)}
 .offer-foot{margin-top:22px;font:italic 600 1.4rem/1.3 'Cormorant Garamond',serif;color:var(--plum)}
 .offer-foot+.btn{margin-top:24px}
 
 /* ---------- REVIEWS ---------- */
-.score{display:flex;align-items:center;gap:20px;margin-top:28px;padding:22px;border-radius:var(--r);background:var(--deep2);border:1px solid rgba(241,217,196,.18)}
+.score{display:flex;align-items:center;gap:20px;margin-top:28px;padding:22px;border-radius:var(--r);background:var(--deep2);border:1px solid rgba(227,204,156,.22)}
 .score__num{font:500 3.8rem/.9 'Jost',sans-serif;letter-spacing:-.03em;color:#fff;white-space:nowrap}
-.score__num span{font-size:.45em;color:#d9c3cc;letter-spacing:0}
+.score__num span{font-size:.45em;color:#c6ccd8;letter-spacing:0}
 .score__stars{color:var(--champ);font-size:1.3rem;letter-spacing:3px}
-.score__txt{margin-top:4px;font-size:.95rem;line-height:1.4;color:#e2cfd6}
+.score__txt{margin-top:4px;font-size:.95rem;line-height:1.4;color:#d3d8e2}
 .score__txt b{font-weight:500;color:#fff}
 .reviews{display:grid;gap:14px;margin-top:16px}
 .review{margin:0;padding:20px;border-radius:18px;background:var(--white);color:var(--plum)}
@@ -158,7 +160,7 @@ button{font:inherit}
 .review .stars{display:block;margin-top:12px;color:#e0a43a;letter-spacing:2px}
 .review p{margin-top:6px;font-size:1rem;line-height:1.55;color:var(--plum2)}
 .review mark{background:linear-gradient(transparent 58%,#f3e2c0 58%);color:var(--plum)}
-.reviews__foot{margin-top:16px;text-align:center;font-size:.86rem;color:#cdb5bf}
+.reviews__foot{margin-top:16px;text-align:center;font-size:.86rem;color:#b6bdca}
 #reviews .btn{margin-top:26px}
 
 /* ---------- JASMINKA + MISS MALTA ---------- */
@@ -196,11 +198,11 @@ button{font:inherit}
 .ps+.btn{margin-top:24px}
 
 /* ---------- FOOTER / STICKY / BOOK ---------- */
-.foot{padding:44px 0 110px;background:var(--deep);color:#cdb5bf;font-size:.92rem}
-.foot img{height:56px;width:auto;mix-blend-mode:screen;margin-bottom:16px}
+.foot{padding:44px 0 110px;background:var(--deep);color:#b6bdca;font-size:.92rem}
+.foot img{height:64px;width:auto;margin-bottom:16px}
 .foot p+p{margin-top:4px}
 .foot a{color:#fff}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(253,248,246,.94);border-top:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(247,242,236,.95);border-top:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease}
 .sticky .btn{max-width:560px;margin:0 auto;min-height:54px}
 .sticky.off{transform:translateY(110%)}
 .book{padding:40px 0 80px}
@@ -221,9 +223,9 @@ button{font:inherit}
   .hero{display:flex;align-items:center;min-height:min(92svh,780px)}
   .hero__photo{position:absolute;inset:0 0 0 40%;height:auto}
   .hero__photo img{object-position:45% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}
-  .hero__photo::after{background:linear-gradient(200deg,rgba(20,10,14,.5) 0%,rgba(20,10,14,0) 25%),linear-gradient(0deg,var(--ivory) 0%,transparent 18%)}
-  .brand{padding:24px 32px 0}
-  .brand img{height:52px}
+  .hero__photo::after{background:linear-gradient(200deg,rgba(16,22,34,.3) 0%,rgba(16,22,34,0) 25%),linear-gradient(0deg,var(--ivory) 0%,transparent 18%)}
+  .brand{position:absolute;top:0;left:0;right:0;padding:12px 40px}
+  .brand img{height:58px}
   .hero__body{margin-top:0;padding-block:90px 60px}
   .hero__body>*{max-width:500px}
   .hero h1{font-size:clamp(4.2rem,7.6vw,6.2rem)}
@@ -257,8 +259,8 @@ button{font:inherit}
 <main id="landing">
 <!-- HERO: same promise, checks and proof as the ad -->
 <section class="hero">
-  <header class="brand"><img src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta" width="140" height="65"></header>
-  <div class="hero__photo"><img src="/images/REF_HERO.jpg" alt="A client glowing during a facial at Alchemy Valletta" width="654" height="705" fetchpriority="high"></div>
+  <header class="brand"><img src="/images/alchemy-logo-gold.png" alt="Alchemy logo" width="129" height="60"></header>
+  <div class="hero__photo"><img src="/images/alchemy-facial-face-and-scalp-massage.jpg" alt="A client relaxing as her therapist massages her face and temples at Alchemy Valletta" width="1080" height="1350" fetchpriority="high" style="object-position:50% 38%"></div>
   <div class="wrap hero__body">
     <h1><em>Tired of</em> Dull Skin?</h1>
     <svg class="brush" viewBox="0 0 210 12" aria-hidden="true"><defs><linearGradient id="brushG" x1="0" x2="1"><stop offset="0" stop-color="#ddb57c" stop-opacity=".15"/><stop offset=".3" stop-color="#d1a865"/><stop offset="1" stop-color="#b9894c" stop-opacity=".1"/></linearGradient></defs><path d="M2 8C46 2 104 1 208 4 136 6 70 8 10 11Z" fill="url(#brushG)"/></svg>
@@ -266,7 +268,7 @@ button{font:inherit}
     <ul class="ticks">
       <li>Personalised Facial Treatments</li>
       <li>Professional Skin Analysis</li>
-      <li>Premium <span class="babor" role="img" aria-label="BABOR">BAB<i>O</i>R</span> Products</li>
+      <li>Professional-grade skincare, chosen for your skin</li>
     </ul>
   </div>
 </section>
@@ -276,7 +278,7 @@ button{font:inherit}
   <div class="wrap narrow">
     <h2>Let&#x27;s plan your holiday skin <em>glow up</em></h2>
     <form class="quiz" id="quiz" novalidate>
-      <div class="quiz__who"><img src="/images/W_jas_face.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
+      <div class="quiz__who"><img src="/images/jasminka-founder-portrait-small.jpg" alt=""><div><strong>Jasminka</strong>Founder, Alchemy Valletta</div><span class="quiz__count" id="quizCount"></span></div>
       <div class="quiz__bar"><i id="quizBar"></i></div>
       <div class="q" data-field="goal"><p class="q__title">What would you most like to change before the new year?</p><div class="q__options">
         <button type="button" class="opt" data-value="Dull, tired-looking skin">Dull, tired-looking skin</button>
@@ -333,19 +335,21 @@ button{font:inherit}
       <h2 class="h2">What&#x27;s included in your facial experience</h2>
       <p class="lead">Your treatment starts with a look at your skin, then we tailor every step to it.</p>
       <div class="gallery">
-        <img src="/images/IMG_7930.jpg" alt="Alchemy therapist applying a BABOR mask" loading="lazy" width="1080" height="1350">
-        <img src="/images/IMG_7933.jpg" alt="Advanced facial technology at Alchemy" loading="lazy" width="1080" height="1350" style="object-position:50% 45%">
-        <img src="/images/IMG_7929.jpg" alt="Facial massage during the treatment" loading="lazy" width="1080" height="1350" style="object-position:50% 30%">
+        <img src="/images/alchemy-therapist-applying-face-mask.jpg" alt="Alchemy therapist applying a face mask with a brush" loading="lazy" width="1080" height="1350">
+        <img src="/images/alchemy-facial-led-light-therapy.jpg" alt="LED light step of a facial at Alchemy, with a sheet mask on the skin" loading="lazy" width="1080" height="1350" style="object-position:50% 45%">
+        <img src="/images/alchemy-therapist-facial-massage.jpg" alt="Alchemy therapist giving a facial massage" loading="lazy" width="1080" height="1350" style="object-position:50% 30%">
       </div>
     </div>
     <div>
       <ul class="offer">
-        <li><span class="tag">Complimentary</span><strong>Professional skin analysis</strong><span>At our Skin Strategy Station we look at your skin&#x27;s condition and what it needs now, before anything touches it.</span></li>
-        <li><span class="tag">Complimentary</span><strong>Your personal skin plan</strong><span>One clear recommendation: which treatment, and why. You decide if you go ahead.</span></li>
+        <li><span class="tag">Complimentary</span><strong>Skin analysis and a personalised plan</strong><span>At our Skin Strategy Station we look at your skin&#x27;s condition and what it needs now, then plan your facial around it.</span></li>
         <li class="feat"><span class="tag">Your treatment</span><strong>The Alchemy Tailored Signature Facial</strong><span>A facial made only for your skin, with the products and techniques it needs on the day. Around 90 minutes just for you.</span></li>
-        <li><strong>Premium <span class="babor" role="img" aria-label="BABOR" style="display:inline-flex;margin:0">BAB<i>O</i>R</span> products</strong><span>BABOR and the professional brands we trust, the same care behind our Miss Malta facials.</span></li>
-        <li><strong>Your own private room</strong><span>It&#x27;s just you and your therapist, so you can fully relax.</span></li>
+        <li><strong>A gentle exfoliation step</strong><span>Clears away dull, tired surface skin so the next steps can work.</span></li>
+        <li><strong>LED light</strong><span>A calm, warm step that supports a fresh, even glow.</span></li>
+        <li><strong>Home-care advice</strong><span>What to use at home so your results last after you leave.</span></li>
+        <li><strong>Professional-grade skincare, chosen for your skin</strong><span>We work with BABOR and other professional brands.</span></li>
       </ul>
+      <div class="xmas"><span class="xmas__tag">Christmas offer</span><strong class="xmas__price">[Price or offer]</strong><span class="xmas__terms">[With which booking] · Valid until [end date]</span></div>
       <p class="offer-foot">Your skin analysis and personal plan are complimentary.</p>
       <a class="btn" href="#book-quiz">Book Your Facial Experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -374,8 +378,8 @@ button{font:inherit}
 <section class="section blush">
   <div class="wrap founder">
     <div class="founder__pics">
-      <figure><img src="/images/W_jasminka.jpg" alt="Jasminka, founder of Alchemy Valletta" loading="lazy" width="400" height="600"><figcaption>Jasminka, founder</figcaption></figure>
-      <figure><img src="/images/W_missmalta.jpg" alt="Jasminka on stage with Miss Malta" loading="lazy" width="480" height="600"><figcaption>With Miss Malta</figcaption></figure>
+      <figure><img src="/images/jasminka-founder-alchemy.jpg" alt="Jasminka, founder of Alchemy, standing in the Valletta studio in her black uniform" loading="lazy" width="400" height="600"><figcaption>Jasminka, founder</figcaption></figure>
+      <figure><img src="/images/jasminka-with-miss-malta.jpg" alt="Jasminka on stage with Miss Malta at the pageant final" loading="lazy" width="480" height="600"><figcaption>With Miss Malta</figcaption></figure>
     </div>
     <div>
       <h2 class="h2">Meet <em>Jasminka</em></h2>
@@ -409,10 +413,9 @@ button{font:inherit}
     <div>
       <div class="faq">
         <details><summary>Is the skin analysis really complimentary?</summary><p>Yes. Your skin analysis and personal plan come at no extra cost.</p></details>
-        <details><summary>Will you try to sell me products?</summary><p>No. You get one honest recommendation. What you do with it is up to you.</p></details>
         <details><summary>I don&#x27;t know which facial I need.</summary><p>That&#x27;s exactly what the analysis is for. We look at your skin first and recommend what fits.</p></details>
-        <details><summary>Is Alchemy a clinic? Are there needles?</summary><p>Alchemy is an advanced skin care centre and spa. This facial is non-invasive: no needles and no downtime.</p></details>
-        <details><summary>Where are you and when are you open?</summary><p>Old Mint Street 39, Valletta. Monday to Wednesday and Friday 10:00 to 19:30, weekends 10:00 to 17:30. Closed Thursdays.</p></details>
+        <details><summary>Is Alchemy a clinic? Are there needles?</summary><p>Alchemy is an advanced skin care studio. This facial is non-invasive: no needles and no downtime.</p></details>
+        <details><summary>Where are you and when are you open?</summary><p>Old Mint Street 39, Valletta. Monday to Wednesday and Friday 10:00 to 19:00. Saturday and Sunday 10:30 to 17:30. Thursday on request.</p></details>
       </div>
       <p class="ps">P.S. The best facial you&#x27;ll have this year starts with a look at your skin, not a menu. Book it before your December plans fill your calendar.</p>
       <a class="btn" href="#book-quiz">Book Your Facial Experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -426,7 +429,7 @@ button{font:inherit}
 <!-- After the form: booking step -->
 <main id="book" class="book" hidden>
   <div class="wrap narrow">
-    <img class="face" src="/images/W_jas_face.jpg" alt="Jasminka">
+    <img class="face" src="/images/jasminka-founder-portrait-small.jpg" alt="Jasminka, founder of Alchemy">
     <h1 id="bookTitle" tabindex="-1">Last step: <em>pick your time</em></h1>
     <p class="lead">Thank you. Choose a time for your facial below, or wait for our call.</p>
     <div class="book__box">
@@ -440,10 +443,10 @@ button{font:inherit}
 
 <footer class="foot">
   <div class="wrap">
-    <img src="/images/W_logo.png" alt="Alchemy, advanced skin and body treatments, Valletta" width="121" height="56" loading="lazy">
+    <img src="/images/alchemy-logo-gold.png" alt="Alchemy logo" width="138" height="64" loading="lazy">
     <p>Alchemy Valletta, Old Mint Street 39, Valletta, Malta</p>
     <p><a href="tel:+35699045740">+356 9904 5740</a> · <a href="mailto:valletta@alchemyspa.online">valletta@alchemyspa.online</a></p>
-    <p>Monday to Wednesday and Friday, 10:00 to 19:30. Saturday and Sunday, 10:00 to 17:30. Closed on Thursdays.</p>
+    <p>Monday to Wednesday and Friday, 10:00 to 19:00. Saturday and Sunday, 10:30 to 17:30. Thursday on request.</p>
     <p><a href="https://alchemyspa.online/valletta/privacy-policy/">Privacy policy</a></p>
   </div>
 </footer>
